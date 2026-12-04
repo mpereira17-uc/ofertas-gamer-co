@@ -1,6 +1,331 @@
 {
  "semanas": [
   {
+   "week": "2026-S49",
+   "date": "2026-12-04T23:19:29Z",
+   "label": "4 de diciembre de 2026",
+   "free": [
+    {
+     "id": "epic-72bd05148adb4e2cacb8b2efaa4c0297-2026-12-10",
+     "title": "Strange Antiquities",
+     "store": "Epic Games Store",
+     "storeId": "epic",
+     "currentPrice": 0,
+     "originalPrice": 37299.0,
+     "currency": "COP",
+     "discountPercentage": 100,
+     "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+     "destinationUrl": "https://store.epicgames.com/es-ES/p/strange-antiquities-e37660",
+     "officialUrl": "https://store.epicgames.com/es-ES/p/strange-antiquities-e37660",
+     "affiliate": false,
+     "expiresAt": "2026-12-10T16:00:00.000Z",
+     "regions": [
+      "CO"
+     ]
+    }
+   ],
+   "deals": [
+    {
+     "id": "cs-109746-7-1.99",
+     "title": "Metro 2033 Redux",
+     "store": "GOG",
+     "storeId": "gog",
+     "currentPrice": 2.05,
+     "originalPrice": 20.26,
+     "currency": "USD",
+     "discountPercentage": 90,
+     "copApproximation": 7113,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167",
+     "destinationUrl": "https://www.gog.com/en/game/metro_2033_redux",
+     "officialUrl": "https://www.gog.com/en/game/metro_2033_redux",
+     "affiliate": false,
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-145915-1-1.99",
+     "title": "Undertale",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 4700,
+     "originalPrice": 23500,
+     "currency": "COP",
+     "discountPercentage": 80,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/capsule_231x87.jpg?t=1757349115",
+     "destinationUrl": "https://store.steampowered.com/app/391540/",
+     "officialUrl": "https://store.steampowered.com/app/391540/",
+     "affiliate": false,
+     "expiresAt": "2026-12-17T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-278335-7-2.39",
+     "title": "Bzzzt",
+     "store": "GOG",
+     "storeId": "gog",
+     "currentPrice": 1.59,
+     "originalPrice": 7.88,
+     "currency": "USD",
+     "discountPercentage": 80,
+     "copApproximation": 5517,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1293170/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1293170/cc5bb40fb30abc202f00500a972470af63df6937/capsule_231x87.jpg?t=1750557220",
+     "destinationUrl": "https://www.gog.com/en/game/bzzzt",
+     "officialUrl": "https://www.gog.com/en/game/bzzzt",
+     "affiliate": false,
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-207442-1-15.00",
+     "title": "Half-Life: Alyx",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 33750,
+     "originalPrice": 134999,
+     "currency": "COP",
+     "discountPercentage": 75,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/546560/capsule_231x87.jpg?t=1790202165",
+     "destinationUrl": "https://store.steampowered.com/app/546560/",
+     "officialUrl": "https://store.steampowered.com/app/546560/",
+     "affiliate": false,
+     "expiresAt": "2026-12-09T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-106762-1-9.99",
+     "title": "Resident Evil 4",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 30450,
+     "originalPrice": 121800,
+     "currency": "COP",
+     "discountPercentage": 75,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_231x87.jpg?t=1772502922",
+     "destinationUrl": "https://store.steampowered.com/app/2050650/",
+     "officialUrl": "https://store.steampowered.com/app/2050650/",
+     "affiliate": false,
+     "expiresAt": "2026-12-17T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-227942-1-9.99",
+     "title": "Disco Elysium - The Final Cut",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 22250,
+     "originalPrice": 89000,
+     "currency": "COP",
+     "discountPercentage": 75,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406",
+     "destinationUrl": "https://store.steampowered.com/app/632470/",
+     "officialUrl": "https://store.steampowered.com/app/632470/",
+     "affiliate": false,
+     "expiresAt": "2026-12-11T17:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-154838-1-6.24",
+     "title": "Tumblestone",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 12500,
+     "originalPrice": 50000,
+     "currency": "COP",
+     "discountPercentage": 75,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/269710/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/269710/capsule_231x87.jpg?t=1768587840",
+     "destinationUrl": "https://store.steampowered.com/app/269710/",
+     "officialUrl": "https://store.steampowered.com/app/269710/",
+     "affiliate": false,
+     "expiresAt": "2026-12-12T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-156-7-4.99",
+     "title": "Crysis",
+     "store": "GOG",
+     "storeId": "gog",
+     "currentPrice": 4.99,
+     "originalPrice": 19.99,
+     "currency": "USD",
+     "discountPercentage": 75,
+     "copApproximation": 17314,
+     "image": "https://images.gog-statics.com/e087bbbde75278ebefe198ce2935c178e29437f0150b4fd44cf32611cde58d20.jpg",
+     "imageSmall": "https://images.gog-statics.com/e087bbbde75278ebefe198ce2935c178e29437f0150b4fd44cf32611cde58d20_product_tile_117h.webp",
+     "destinationUrl": "https://www.gog.com/en/game/crysis",
+     "officialUrl": "https://www.gog.com/en/game/crysis",
+     "affiliate": false,
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-258222-1-9.89",
+     "title": "Ghost Trick: Phantom Detective",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 31878,
+     "originalPrice": 96600,
+     "currency": "COP",
+     "discountPercentage": 67,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1967430/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1967430/capsule_231x87.jpg?t=1787717141",
+     "destinationUrl": "https://store.steampowered.com/app/1967430/",
+     "officialUrl": "https://store.steampowered.com/app/1967430/",
+     "affiliate": false,
+     "expiresAt": "2026-12-17T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-172155-1-5.09",
+     "title": "Into the Breach",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 8500,
+     "originalPrice": 25000,
+     "currency": "COP",
+     "discountPercentage": 66,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/capsule_231x87.jpg?t=1755610784",
+     "destinationUrl": "https://store.steampowered.com/app/590380/",
+     "officialUrl": "https://store.steampowered.com/app/590380/",
+     "affiliate": false,
+     "expiresAt": "2026-12-07T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    }
+   ],
+   "games": [
+    {
+     "id": "steam-3384600",
+     "title": "El profesor Layton y el Nuevo Mundo a vapor",
+     "date": "2026-12-09",
+     "precision": "day",
+     "platforms": [
+      "Windows",
+      "Switch",
+      "PlayStation"
+     ],
+     "genres": [
+      "Aventura"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/da1823b1333bae611cf0037eafc2b99f10b2ad95/header_spanish.jpg?t=1796208543",
+     "url": "https://store.steampowered.com/app/3384600/",
+     "store": "Steam"
+    },
+    {
+     "id": "steam-2694490",
+     "title": "Path of Exile 2",
+     "date": "2026-12-11",
+     "precision": "day",
+     "platforms": [
+      "Xbox",
+      "PlayStation",
+      "Mac",
+      "Windows"
+     ],
+     "genres": [
+      "Videojuego de rol de acción"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/24eeddcbda17903f03d819588757e40845f8115f/header.jpg?t=1787697213",
+     "url": "https://store.steampowered.com/app/2694490/",
+     "store": "Steam",
+     "source": "wikidata"
+    },
+    {
+     "id": "steam-4150720",
+     "title": "PUKEY GODDESS SHOT TRICK",
+     "date": "2026-12-08",
+     "precision": "day",
+     "platforms": [
+      "Windows"
+     ],
+     "genres": [
+      "Aventura",
+      "Casual",
+      "Indie"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1795839072",
+     "url": "https://store.steampowered.com/app/4150720/",
+     "store": "Steam"
+    },
+    {
+     "id": "wd-Q136373824",
+     "title": "Petit Planet",
+     "date": "2026-12-04",
+     "precision": "day",
+     "platforms": [
+      "Windows",
+      "Switch"
+     ],
+     "genres": [
+      "Videojuego de simulación"
+     ],
+     "image": "https://i.ytimg.com/vi/7HyMwlxRcCg/maxresdefault.jpg",
+     "url": "https://es.wikipedia.org/wiki/Petit_Planet",
+     "store": "Wikipedia",
+     "source": "wikidata"
+    },
+    {
+     "id": "steam-2916700",
+     "title": "Attack on Titan 3 / A.O.T. 3",
+     "date": "2026-12-09",
+     "precision": "day",
+     "platforms": [
+      "Windows",
+      "Xbox",
+      "PlayStation",
+      "Switch"
+     ],
+     "genres": [
+      "Acción"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/4f8050e28af7bfa290b187dda2ecf776db7b6c85/header.jpg?t=1796086815",
+     "url": "https://store.steampowered.com/app/2916700/",
+     "store": "Steam"
+    },
+    {
+     "id": "steam-4452700",
+     "title": "STAGE TOUR",
+     "date": "2026-12-10",
+     "precision": "day",
+     "platforms": [
+      "Windows",
+      "Switch",
+      "Xbox",
+      "PlayStation"
+     ],
+     "genres": [
+      "Acción"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg?t=1795002091",
+     "url": "https://store.steampowered.com/app/4452700/",
+     "store": "Steam"
+    }
+   ]
+  },
+  {
    "week": "2026-S48",
    "date": "2026-11-28T00:05:58Z",
    "label": "27 de noviembre de 2026",
