@@ -2,30 +2,31 @@
  "sources": {
   "Epic": {
    "fails": 0,
-   "lastOk": "2026-12-08T02:14:39Z"
+   "lastOk": "2026-12-08T15:38:53Z"
   },
   "CheapShark": {
    "fails": 0,
-   "lastOk": "2026-12-08T02:14:39Z"
+   "lastOk": "2026-12-08T15:38:53Z"
   },
   "Steam (lanzamientos)": {
    "fails": 0,
-   "lastOk": "2026-12-08T02:14:39Z"
+   "lastOk": "2026-12-08T15:38:53Z"
   },
   "Wikidata": {
-   "fails": 0,
-   "lastOk": "2026-12-08T02:14:39Z"
+   "fails": 1,
+   "lastOk": "2026-12-08T02:14:39Z",
+   "since": "2026-12-08T15:38:53Z"
   },
   "Steam (gratis para siempre)": {
    "fails": 0,
-   "lastOk": "2026-12-08T02:14:39Z"
+   "lastOk": "2026-12-08T15:38:53Z"
   },
   "Códigos (HoYoverse)": {
    "fails": 0,
-   "lastOk": "2026-12-08T02:14:39Z"
+   "lastOk": "2026-12-08T15:38:53Z"
   }
  },
- "linksDay": "2026-12-07",
+ "linksDay": "2026-12-08",
  "linksChecked": 30,
  "linksBroken": [],
  "reportMonth": "2026-12"
