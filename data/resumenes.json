@@ -1,6 +1,329 @@
 {
  "semanas": [
   {
+   "week": "2026-S50",
+   "date": "2026-12-12T01:37:08Z",
+   "label": "11 de diciembre de 2026",
+   "free": [
+    {
+     "id": "epic-641526672f1141f68b0c0d2ae293e523-2026-12-17",
+     "title": "Skull and Bones Deluxe Edition",
+     "store": "Epic Games Store",
+     "storeId": "epic",
+     "currentPrice": 0,
+     "currency": "COP",
+     "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+     "destinationUrl": "https://store.epicgames.com/es-ES/p/skull-and-bones--deluxe-edition",
+     "officialUrl": "https://store.epicgames.com/es-ES/p/skull-and-bones--deluxe-edition",
+     "affiliate": false,
+     "expiresAt": "2026-12-17T16:00:00.000Z",
+     "regions": [
+      "CO"
+     ]
+    }
+   ],
+   "deals": [
+    {
+     "id": "cs-254380-1-4.99",
+     "title": "Chained Echoes",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 6700,
+     "originalPrice": 33500,
+     "currency": "COP",
+     "discountPercentage": 80,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229240/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229240/capsule_231x87.jpg?t=1796652333",
+     "destinationUrl": "https://store.steampowered.com/app/1229240/",
+     "officialUrl": "https://store.steampowered.com/app/1229240/",
+     "affiliate": false,
+     "expiresAt": "2026-12-15T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-145915-1-1.99",
+     "title": "Undertale",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 4700,
+     "originalPrice": 23500,
+     "currency": "COP",
+     "discountPercentage": 80,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/capsule_231x87.jpg?t=1757349115",
+     "destinationUrl": "https://store.steampowered.com/app/391540/",
+     "officialUrl": "https://store.steampowered.com/app/391540/",
+     "affiliate": false,
+     "expiresAt": "2026-12-17T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-257-7-1.25",
+     "title": "Freedom Force",
+     "store": "GOG",
+     "storeId": "gog",
+     "currentPrice": 1.25,
+     "originalPrice": 4.99,
+     "currency": "USD",
+     "discountPercentage": 75,
+     "copApproximation": 4382,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8880/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8880/capsule_231x87.jpg?t=1569012854",
+     "destinationUrl": "https://www.gog.com/en/game/freedom_force",
+     "officialUrl": "https://www.gog.com/en/game/freedom_force",
+     "affiliate": false,
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-270559-7-4.99",
+     "title": "The Making of Karateka",
+     "store": "GOG",
+     "storeId": "gog",
+     "currentPrice": 2.69,
+     "originalPrice": 10.84,
+     "currency": "USD",
+     "discountPercentage": 75,
+     "copApproximation": 9430,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1163060/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1163060/capsule_231x87.jpg?t=1773073858",
+     "destinationUrl": "https://www.gog.com/en/game/the_making_of_karateka",
+     "officialUrl": "https://www.gog.com/en/game/the_making_of_karateka",
+     "affiliate": false,
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-160-7-1.79",
+     "title": "Star Wars Jedi Knight: Dark Forces II",
+     "store": "GOG",
+     "storeId": "gog",
+     "currentPrice": 1.25,
+     "originalPrice": 4.18,
+     "currency": "USD",
+     "discountPercentage": 70,
+     "copApproximation": 4382,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32380/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32380/capsule_231x87.jpg?t=1741814501",
+     "destinationUrl": "https://www.gog.com/en/game/star_wars_jedi_knight_dark_forces_ii",
+     "officialUrl": "https://www.gog.com/en/game/star_wars_jedi_knight_dark_forces_ii",
+     "affiliate": false,
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-253-7-2.99",
+     "title": "The Longest Journey",
+     "store": "GOG",
+     "storeId": "gog",
+     "currentPrice": 2.05,
+     "originalPrice": 6.75,
+     "currency": "USD",
+     "discountPercentage": 70,
+     "copApproximation": 7187,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6310/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6310/capsule_231x87.jpg?t=1675333329",
+     "destinationUrl": "https://www.gog.com/en/game/the_longest_journey",
+     "officialUrl": "https://www.gog.com/en/game/the_longest_journey",
+     "affiliate": false,
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-172155-7-4.65",
+     "title": "Into the Breach",
+     "store": "GOG",
+     "storeId": "gog",
+     "currentPrice": 1.85,
+     "originalPrice": 5.92,
+     "currency": "USD",
+     "discountPercentage": 69,
+     "copApproximation": 6485,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/capsule_231x87.jpg?t=1755610784",
+     "destinationUrl": "https://www.gog.com/en/game/into_the_breach",
+     "officialUrl": "https://www.gog.com/en/game/into_the_breach",
+     "affiliate": false,
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-332562-7-19.99",
+     "title": "The Witcher 3: Wild Hunt  Remastered",
+     "store": "GOG",
+     "storeId": "gog",
+     "currentPrice": 13.09,
+     "originalPrice": 32.75,
+     "currency": "USD",
+     "discountPercentage": 60,
+     "copApproximation": 45889,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/18d06e8c33631b92a9727ac73cce3f4d81168ce8/capsule_231x87.jpg?t=1797005586",
+     "destinationUrl": "https://www.gog.com/en/game/the_witcher_3_wild_hunt_game_of_the_year_edition",
+     "officialUrl": "https://www.gog.com/en/game/the_witcher_3_wild_hunt_game_of_the_year_edition",
+     "affiliate": false,
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-186-1-2.00",
+     "title": "BioShock 2",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 4000,
+     "originalPrice": 40000,
+     "currency": "COP",
+     "discountPercentage": 90,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904",
+     "destinationUrl": "https://store.steampowered.com/app/8850/",
+     "officialUrl": "https://store.steampowered.com/app/8850/",
+     "affiliate": false,
+     "expiresAt": "2026-12-18T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-57-1-1.24",
+     "title": "LIMBO",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 2950,
+     "originalPrice": 29500,
+     "currency": "COP",
+     "discountPercentage": 90,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/capsule_231x87.jpg?t=1761819450",
+     "destinationUrl": "https://store.steampowered.com/app/48000/",
+     "officialUrl": "https://store.steampowered.com/app/48000/",
+     "affiliate": false,
+     "expiresAt": "2026-12-14T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    }
+   ],
+   "games": [
+    {
+     "id": "steam-2694490",
+     "title": "Path of Exile 2",
+     "date": "2026-12-11",
+     "precision": "day",
+     "platforms": [
+      "Xbox",
+      "PlayStation",
+      "Mac",
+      "Windows"
+     ],
+     "genres": [
+      "Videojuego de rol de acción"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/24eeddcbda17903f03d819588757e40845f8115f/header.jpg?t=1787697213",
+     "url": "https://store.steampowered.com/app/2694490/",
+     "store": "Steam",
+     "source": "wikidata"
+    },
+    {
+     "id": "steam-5246700",
+     "title": "Defilade",
+     "date": "2026-12-15",
+     "precision": "day",
+     "platforms": [
+      "Windows",
+      "Mac"
+     ],
+     "genres": [
+      "Estrategia",
+      "Acceso anticipado"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1795706388",
+     "url": "https://store.steampowered.com/app/5246700/",
+     "store": "Steam"
+    },
+    {
+     "id": "wd-Q134465660",
+     "title": "Silver Palace",
+     "date": "2026-12-14",
+     "precision": "day",
+     "platforms": [
+      "PlayStation",
+      "Windows"
+     ],
+     "genres": [
+      "Videojuego de rol de acción",
+      "Videojuego gacha"
+     ],
+     "image": "",
+     "url": "https://en.wikipedia.org/wiki/Silver_Palace",
+     "store": "Wikipedia",
+     "source": "wikidata"
+    },
+    {
+     "id": "steam-3216520",
+     "title": "Sandcastle",
+     "date": "2026-12-15",
+     "precision": "day",
+     "platforms": [
+      "Windows",
+      "Mac",
+      "Linux"
+     ],
+     "genres": [
+      "Casual",
+      "Indie",
+      "Simuladores"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/32a096d34be1472a135bf1cf2dfd60d1660f8f4a/header.jpg?t=1796897280",
+     "url": "https://store.steampowered.com/app/3216520/",
+     "store": "Steam"
+    },
+    {
+     "id": "steam-3585490",
+     "title": "Standard Procedures",
+     "date": "2026-12-14",
+     "precision": "day",
+     "platforms": [
+      "Windows"
+     ],
+     "genres": [
+      "Acción",
+      "Casual",
+      "Indie"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1796236845",
+     "url": "https://store.steampowered.com/app/3585490/",
+     "store": "Steam"
+    },
+    {
+     "id": "steam-4929280",
+     "title": "Act Normal",
+     "date": "2026-12-15",
+     "precision": "day",
+     "platforms": [
+      "Windows"
+     ],
+     "genres": [
+      "Casual",
+      "Indie"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1796419736",
+     "url": "https://store.steampowered.com/app/4929280/",
+     "store": "Steam"
+    }
+   ]
+  },
+  {
    "week": "2026-S49",
    "date": "2026-12-04T23:19:29Z",
    "label": "4 de diciembre de 2026",
