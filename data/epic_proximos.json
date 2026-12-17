@@ -1,13 +1,21 @@
 {
- "updatedAt": "2026-12-17T06:03:37Z",
+ "updatedAt": "2026-12-17T15:10:33Z",
  "games": [
   {
    "id": "epic-b5d4165634b946f2a40e5162a7b6288f-2026-12-17",
-   "title": "Mystery Game 2 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/es-ES/p/[]",
-   "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "title": "My Time at Sandrock",
+   "url": "https://store.epicgames.com/es-ES/p/my-time-at-sandrock",
+   "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
    "startsAt": "2026-12-17T16:00:00.000Z",
    "expiresAt": "2026-12-18T16:00:00.000Z"
+  },
+  {
+   "id": "epic-7b086ec5e2da42aa95a0197c4bea79e2-2026-12-18",
+   "title": "Mystery Game 3 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/es-ES/p/[]",
+   "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "startsAt": "2026-12-18T16:00:00.000Z",
+   "expiresAt": "2026-12-19T16:00:00.000Z"
   }
  ]
 }
