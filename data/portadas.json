@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T20:09:06Z",
+ "updatedAt": "2026-12-20T23:39:56Z",
  "apps": {
   "571310": {
    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571310/library_600x900.jpg?t=1726132098",
@@ -209,17 +209,6 @@
     "label": "Muy positivas",
     "pct": 92,
     "count": 26813
-   },
-   "deck": "playable",
-   "at": "2026-12-12T01:37:08Z"
-  },
-  "368340": {
-   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368340/library_600x900.jpg?t=1788522282",
-   "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368340/library_hero.jpg?t=1788522282",
-   "reviews": {
-    "label": "Muy positivas",
-    "pct": 91,
-    "count": 16578
    },
    "deck": "playable",
    "at": "2026-12-12T01:37:08Z"
@@ -3557,17 +3546,6 @@
    "deck": null,
    "at": "2026-12-18T05:34:02Z"
   },
-  "919410": {
-   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/919410/library_600x900.jpg?t=1789476538",
-   "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/919410/library_hero.jpg?t=1789476538",
-   "reviews": {
-    "label": "Muy positivas",
-    "pct": 80,
-    "count": 221
-   },
-   "deck": "playable",
-   "at": "2026-12-18T05:34:02Z"
-  },
   "8000": {
    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8000/library_600x900.jpg?t=1729009457",
    "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8000/library_hero.jpg?t=1729009457",
@@ -4184,17 +4162,6 @@
    "deck": "playable",
    "at": "2026-12-18T05:34:02Z"
   },
-  "356400": {
-   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/356400/library_600x900.jpg?t=1677622045",
-   "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/356400/library_hero.jpg?t=1677622045",
-   "reviews": {
-    "label": "Muy positivas",
-    "pct": 91,
-    "count": 4076
-   },
-   "deck": "verified",
-   "at": "2026-12-18T05:34:02Z"
-  },
   "1619520": {
    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1619520/9cf28dc8555bac92a690cfdd30b161c09c72216d/library_capsule.jpg?t=1796911513",
    "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1619520/8a117690134a8fdd4a8dbf84d04cbe50a4cf5355/library_hero.jpg?t=1796911513",
@@ -4513,6 +4480,28 @@
    },
    "deck": "playable",
    "at": "2026-12-19T05:25:00Z"
+  },
+  "390290": {
+   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/390290/library_600x900.jpg?t=1762291079",
+   "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/390290/library_hero.jpg?t=1762291079",
+   "reviews": {
+    "label": "Muy positivas",
+    "pct": 89,
+    "count": 599
+   },
+   "deck": "verified",
+   "at": "2026-12-20T23:39:56Z"
+  },
+  "1250760": {
+   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250760/library_600x900.jpg?t=1772681524",
+   "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250760/library_hero.jpg?t=1772681524",
+   "reviews": {
+    "label": "Muy positivas",
+    "pct": 94,
+    "count": 7625
+   },
+   "deck": "playable",
+   "at": "2026-12-20T23:39:56Z"
   }
  }
 }
