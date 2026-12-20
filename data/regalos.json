@@ -1,6 +1,19 @@
 {
- "updatedAt": "2026-12-20T14:37:36Z",
+ "updatedAt": "2026-12-20T20:09:06Z",
  "items": [
+  {
+   "id": "gp-3901",
+   "title": "Graveyard Keeper",
+   "type": "game",
+   "group": "epic",
+   "platforms": "PC, Epic Games Store",
+   "worth": "$19.99",
+   "endsOn": "2026-12-21",
+   "image": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg",
+   "url": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
+   "firstSeen": "2026-12-20T20:09:06Z",
+   "active": true
+  },
   {
    "id": "gp-3900",
    "title": "Bebok Invasion",
@@ -15,32 +28,6 @@
    "active": true
   },
   {
-   "id": "gp-3899",
-   "title": "1000xRESIST",
-   "type": "game",
-   "group": "epic",
-   "platforms": "PC, Epic Games Store",
-   "worth": "$19.99",
-   "endsOn": "2026-12-20",
-   "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
-   "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
-   "firstSeen": "2026-12-19T19:52:13Z",
-   "active": true
-  },
-  {
-   "id": "gp-3896",
-   "title": "Vampire Party",
-   "type": "game",
-   "group": "steam",
-   "platforms": "PC, Steam",
-   "worth": "$1.99",
-   "endsOn": "2026-12-20",
-   "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-   "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-   "firstSeen": "2026-12-18T20:36:25Z",
-   "active": true
-  },
-  {
    "id": "gp-3894",
    "title": "Circle Empires",
    "type": "game",
@@ -51,19 +38,6 @@
    "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
    "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
    "firstSeen": "2026-12-18T15:05:47Z",
-   "active": true
-  },
-  {
-   "id": "gp-3893",
-   "title": "Nightholme Playtest (Steam)",
-   "type": "early access",
-   "group": "steam",
-   "platforms": "PC, Steam",
-   "worth": "",
-   "endsOn": "2026-12-20",
-   "image": "https://www.gamerpower.com/offers/1b/6b24a3b918429.jpg",
-   "url": "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway",
-   "firstSeen": "2026-12-18T05:34:02Z",
    "active": true
   },
   {
@@ -194,19 +168,6 @@
    "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
    "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
    "firstSeen": "2026-10-30T17:50:26Z",
-   "active": true
-  },
-  {
-   "id": "gp-3829",
-   "title": "MOLOKAUST",
-   "type": "game",
-   "group": "itch",
-   "platforms": "PC, Itch.io, DRM-Free",
-   "worth": "$10.00",
-   "endsOn": "2026-12-20",
-   "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
-   "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
-   "firstSeen": "2026-12-16T21:11:52Z",
    "active": true
   },
   {
@@ -377,6 +338,58 @@
    "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
    "firstSeen": "2026-10-26T19:15:59Z",
    "active": true
+  },
+  {
+   "id": "gp-3899",
+   "title": "1000xRESIST",
+   "type": "game",
+   "group": "epic",
+   "platforms": "PC, Epic Games Store",
+   "worth": "$19.99",
+   "endsOn": "2026-12-20",
+   "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
+   "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
+   "firstSeen": "2026-12-19T19:52:13Z",
+   "active": false
+  },
+  {
+   "id": "gp-3896",
+   "title": "Vampire Party",
+   "type": "game",
+   "group": "steam",
+   "platforms": "PC, Steam",
+   "worth": "$1.99",
+   "endsOn": "2026-12-20",
+   "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
+   "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
+   "firstSeen": "2026-12-18T20:36:25Z",
+   "active": false
+  },
+  {
+   "id": "gp-3893",
+   "title": "Nightholme Playtest (Steam)",
+   "type": "early access",
+   "group": "steam",
+   "platforms": "PC, Steam",
+   "worth": "",
+   "endsOn": "2026-12-20",
+   "image": "https://www.gamerpower.com/offers/1b/6b24a3b918429.jpg",
+   "url": "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway",
+   "firstSeen": "2026-12-18T05:34:02Z",
+   "active": false
+  },
+  {
+   "id": "gp-3829",
+   "title": "MOLOKAUST",
+   "type": "game",
+   "group": "itch",
+   "platforms": "PC, Itch.io, DRM-Free",
+   "worth": "$10.00",
+   "endsOn": "2026-12-20",
+   "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
+   "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
+   "firstSeen": "2026-12-16T21:11:52Z",
+   "active": false
   },
   {
    "id": "gp-3898",
