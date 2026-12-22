@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T17:58:21Z",
+ "updatedAt": "2026-12-22T02:12:25Z",
  "games": [
   {
    "id": "steam-730",
@@ -89,6 +89,19 @@
    ]
   },
   {
+   "id": "steam-2767030",
+   "title": "Marvel Rivals",
+   "url": "https://store.steampowered.com/app/2767030/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/c61f65c5968af5d85b0393005991ecee0184fcaf/header.jpg?t=1792140776",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/642aef5f7b0db415751d85368dc907949f4a48f7/capsule_sm_120_alt_assets_11.jpg?t=1796983207",
+   "headerChecked": true,
+   "genres": [
+    "Acción",
+    "Aventura",
+    "Casual"
+   ]
+  },
+  {
    "id": "steam-578080",
    "title": "PUBG: BATTLEGROUNDS",
    "url": "https://store.steampowered.com/app/578080/",
@@ -102,16 +115,14 @@
    ]
   },
   {
-   "id": "steam-2767030",
-   "title": "Marvel Rivals",
-   "url": "https://store.steampowered.com/app/2767030/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/c61f65c5968af5d85b0393005991ecee0184fcaf/header.jpg?t=1792140776",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/642aef5f7b0db415751d85368dc907949f4a48f7/capsule_sm_120_alt_assets_11.jpg?t=1796983207",
+   "id": "steam-359550",
+   "title": "Tom Clancy's Rainbow Six Siege",
+   "url": "https://store.steampowered.com/app/359550/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/ee838739b8241c6f58361b88ae769dfd64dc4b87/header_alt_assets_27_spanish.jpg?t=1792001976",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/21981f983e324cd25abc442dd9f012b744403f00/capsule_sm_120_alt_assets_30_spanish.jpg?t=1797341176",
    "headerChecked": true,
    "genres": [
-    "Acción",
-    "Aventura",
-    "Casual"
+    "Acción"
    ]
   },
   {
@@ -127,17 +138,6 @@
    ]
   },
   {
-   "id": "steam-359550",
-   "title": "Tom Clancy's Rainbow Six Siege",
-   "url": "https://store.steampowered.com/app/359550/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/ee838739b8241c6f58361b88ae769dfd64dc4b87/header_alt_assets_27_spanish.jpg?t=1792001976",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/21981f983e324cd25abc442dd9f012b744403f00/capsule_sm_120_alt_assets_30_spanish.jpg?t=1797341176",
-   "headerChecked": true,
-   "genres": [
-    "Acción"
-   ]
-  },
-  {
    "id": "steam-1665460",
    "title": "eFootball™",
    "url": "https://store.steampowered.com/app/1665460/",
@@ -147,17 +147,6 @@
    "genres": [
     "Simuladores",
     "Deportes"
-   ]
-  },
-  {
-   "id": "steam-2807960",
-   "title": "Battlefield™ 6",
-   "url": "https://store.steampowered.com/app/2807960/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1796745552",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/d7ae078e0a543a97ff5a5d72165999535b0b1cdc/capsule_sm_120.jpg?t=1796745552",
-   "headerChecked": true,
-   "genres": [
-    "Acción"
    ]
   },
   {
@@ -174,16 +163,38 @@
    ]
   },
   {
-   "id": "steam-552990",
-   "title": "World of Warships",
-   "url": "https://store.steampowered.com/app/552990/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/9684685d206bf6a74fb21cdb49eb4748c61b1c79/header_alt_assets_16.jpg?t=1791478284",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/a92f4c1487f8d01d26dda290f101ef5eac57d162/capsule_sm_120.jpg?t=1796842849",
+   "id": "steam-2807960",
+   "title": "Battlefield™ 6",
+   "url": "https://store.steampowered.com/app/2807960/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1796745552",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/d7ae078e0a543a97ff5a5d72165999535b0b1cdc/capsule_sm_120.jpg?t=1796745552",
+   "headerChecked": true,
+   "genres": [
+    "Acción"
+   ]
+  },
+  {
+   "id": "steam-3513350",
+   "title": "Wuthering Waves",
+   "url": "https://store.steampowered.com/app/3513350/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/fb969539fb0373bd5ee07c767bf9dafa4afae5c3/header.jpg?t=1791864800",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3513350/2eb17198e3426603adb067d74014b5b710c01d54/capsule_sm_120.jpg?t=1797895525",
    "headerChecked": true,
    "genres": [
     "Acción",
-    "Multijugador masivo",
-    "Simuladores"
+    "Aventura",
+    "Rol"
+   ]
+  },
+  {
+   "id": "steam-2357570",
+   "title": "Overwatch®",
+   "url": "https://store.steampowered.com/app/2357570/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1791576843",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/2e30fae166db03e4ca0ead19e03c02515d5b8001/capsule_sm_120_alt_assets_24.jpg?t=1797461827",
+   "headerChecked": true,
+   "genres": [
+    "Acción"
    ]
   },
   {
@@ -200,51 +211,16 @@
    ]
   },
   {
-   "id": "steam-2357570",
-   "title": "Overwatch®",
-   "url": "https://store.steampowered.com/app/2357570/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1791576843",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/2e30fae166db03e4ca0ead19e03c02515d5b8001/capsule_sm_120_alt_assets_24.jpg?t=1797461827",
-   "headerChecked": true,
-   "genres": [
-    "Acción"
-   ]
-  },
-  {
-   "id": "steam-1407200",
-   "title": "World of Tanks",
-   "url": "https://store.steampowered.com/app/1407200/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1796387011",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1407200/d7ebe4d7dfb1fe42c7eb4ded656356199dd4ac82/capsule_sm_120.jpg?t=1797596666",
+   "id": "steam-552990",
+   "title": "World of Warships",
+   "url": "https://store.steampowered.com/app/552990/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/9684685d206bf6a74fb21cdb49eb4748c61b1c79/header_alt_assets_16.jpg?t=1791478284",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/a92f4c1487f8d01d26dda290f101ef5eac57d162/capsule_sm_120.jpg?t=1796842849",
    "headerChecked": true,
    "genres": [
     "Acción",
     "Multijugador masivo",
     "Simuladores"
-   ]
-  },
-  {
-   "id": "steam-4126040",
-   "title": "Aniimo",
-   "url": "https://store.steampowered.com/app/4126040/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4126040/bf9b76d25ac135baf8f313d9a095e754fd2e950b/header.jpg?t=1792665446",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/980f28e5edf08dda3c80dfe65aaa6ec074e2c138/capsule_sm_120.jpg?t=1796994190",
-   "headerChecked": true,
-   "genres": [
-    "Acción",
-    "Aventura",
-    "Multijugador masivo"
-   ]
-  },
-  {
-   "id": "steam-1962663",
-   "title": "Call of Duty®: Warzone™",
-   "url": "https://store.steampowered.com/app/1962663/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/c5be0e42beb9bc881855e5d8cbac003576c0ab4c/header.jpg?t=1793941339",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962663/f7453f06da0b6c13d866f70b72f258bac9628855/capsule_sm_120.jpg?t=1797361118",
-   "headerChecked": true,
-   "genres": [
-    "Acción"
    ]
   },
   {
@@ -261,6 +237,43 @@
    ]
   },
   {
+   "id": "steam-1407200",
+   "title": "World of Tanks",
+   "url": "https://store.steampowered.com/app/1407200/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1796387011",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1407200/d7ebe4d7dfb1fe42c7eb4ded656356199dd4ac82/capsule_sm_120.jpg?t=1797596666",
+   "headerChecked": true,
+   "genres": [
+    "Acción",
+    "Multijugador masivo",
+    "Simuladores"
+   ]
+  },
+  {
+   "id": "steam-1962663",
+   "title": "Call of Duty®: Warzone™",
+   "url": "https://store.steampowered.com/app/1962663/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/c5be0e42beb9bc881855e5d8cbac003576c0ab4c/header.jpg?t=1793941339",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962663/f7453f06da0b6c13d866f70b72f258bac9628855/capsule_sm_120.jpg?t=1797361118",
+   "headerChecked": true,
+   "genres": [
+    "Acción"
+   ]
+  },
+  {
+   "id": "steam-4126040",
+   "title": "Aniimo",
+   "url": "https://store.steampowered.com/app/4126040/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4126040/bf9b76d25ac135baf8f313d9a095e754fd2e950b/header.jpg?t=1792665446",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/980f28e5edf08dda3c80dfe65aaa6ec074e2c138/capsule_sm_120.jpg?t=1796994190",
+   "headerChecked": true,
+   "genres": [
+    "Acción",
+    "Aventura",
+    "Multijugador masivo"
+   ]
+  },
+  {
    "id": "steam-438100",
    "title": "VRChat",
    "url": "https://store.steampowered.com/app/438100/",
@@ -274,28 +287,15 @@
    ]
   },
   {
-   "id": "steam-3224770",
-   "title": "Umamusume: Pretty Derby",
-   "url": "https://store.steampowered.com/app/3224770/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224770/4c813a42cc79c64901f2e1fa3dce196366844613/header.jpg?t=1796027695",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224770/8ec1b9ecbdf9af10a1c21aaf1b2a2f3be58bf097/capsule_sm_120.jpg?t=1796027695",
-   "headerChecked": true,
-   "genres": [
-    "Simuladores",
-    "Deportes"
-   ]
-  },
-  {
-   "id": "steam-2139460",
-   "title": "Once Human",
-   "url": "https://store.steampowered.com/app/2139460/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/c18b08a2f93dec32fcc5fa71bc2da44ee42de1f0/header.jpg?t=1792640697",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2139460/532a9ad282f0a0605f16c27b8dcbb86318c10b00/capsule_sm_120.jpg?t=1797820936",
+   "id": "steam-1085660",
+   "title": "Destiny 2",
+   "url": "https://store.steampowered.com/app/1085660/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/0ccf0dc0a8c4ec078db7ab99ddc820b2fa884441/header.jpg?t=1781815889",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1085660/953a00adc58cc0758102a5026dda6f2a76a5a6a1/capsule_sm_120.jpg?t=1781815889",
    "headerChecked": true,
    "genres": [
     "Acción",
-    "Aventura",
-    "Casual"
+    "Aventura"
    ]
   },
   {
@@ -312,28 +312,16 @@
    ]
   },
   {
-   "id": "steam-3513350",
-   "title": "Wuthering Waves",
-   "url": "https://store.steampowered.com/app/3513350/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/fb969539fb0373bd5ee07c767bf9dafa4afae5c3/header.jpg?t=1791864800",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3513350/dfc00b5174879d03f6c8ec508d9360a66d5729a5/capsule_sm_120.jpg?t=1794439536",
+   "id": "steam-2139460",
+   "title": "Once Human",
+   "url": "https://store.steampowered.com/app/2139460/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/c18b08a2f93dec32fcc5fa71bc2da44ee42de1f0/header.jpg?t=1792640697",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2139460/532a9ad282f0a0605f16c27b8dcbb86318c10b00/capsule_sm_120.jpg?t=1797820936",
    "headerChecked": true,
    "genres": [
     "Acción",
     "Aventura",
-    "Rol"
-   ]
-  },
-  {
-   "id": "steam-1085660",
-   "title": "Destiny 2",
-   "url": "https://store.steampowered.com/app/1085660/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/0ccf0dc0a8c4ec078db7ab99ddc820b2fa884441/header.jpg?t=1781815889",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1085660/953a00adc58cc0758102a5026dda6f2a76a5a6a1/capsule_sm_120.jpg?t=1781815889",
-   "headerChecked": true,
-   "genres": [
-    "Acción",
-    "Aventura"
+    "Casual"
    ]
   },
   {
@@ -350,15 +338,27 @@
    ]
   },
   {
-   "id": "steam-1449850",
-   "title": "Yu-Gi-Oh! Master Duel",
-   "url": "https://store.steampowered.com/app/1449850/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/3dabbf618664c7a561202771e3754b6690949159/header.jpg?t=1788064919",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449850/cc22c3ceaa31b5fc073dd32d237acc65a9efde6d/capsule_sm_120.jpg?t=1793252158",
+   "id": "steam-3224770",
+   "title": "Umamusume: Pretty Derby",
+   "url": "https://store.steampowered.com/app/3224770/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224770/4c813a42cc79c64901f2e1fa3dce196366844613/header.jpg?t=1796027695",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224770/8ec1b9ecbdf9af10a1c21aaf1b2a2f3be58bf097/capsule_sm_120.jpg?t=1796027695",
    "headerChecked": true,
    "genres": [
     "Simuladores",
-    "Estrategia"
+    "Deportes"
+   ]
+  },
+  {
+   "id": "steam-2739630",
+   "title": "of the Devil",
+   "url": "https://store.steampowered.com/app/2739630/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2739630/1c3d330cc4c56eec1881192ba75e091ee75502fe/header.jpg?t=1774547790",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2739630/c9393503304434b6b1fe0143097fca3a334110eb/capsule_sm_120.jpg?t=1774547790",
+   "headerChecked": true,
+   "genres": [
+    "Aventura",
+    "Indie"
    ]
   },
   {
@@ -373,28 +373,6 @@
     "Aventura",
     "Rol"
    ]
-  },
-  {
-   "id": "steam-1818450",
-   "title": "STALZONE",
-   "url": "https://store.steampowered.com/app/1818450/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818450/03ac3c6b881ac2c344fb465bfec8a707d24f33a9/header.jpg?t=1796813736",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1818450/fd1772050e65effa6ec4d0dc698c41617b46042d/capsule_sm_120.jpg?t=1797021203",
-   "headerChecked": true,
-   "genres": [
-    "Acción",
-    "Multijugador masivo",
-    "Rol"
-   ]
-  },
-  {
-   "id": "steam-1973530",
-   "title": "Limbus Company",
-   "url": "https://store.steampowered.com/app/1973530/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1792746022",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1973530/capsule_sm_120.jpg?t=1797596506",
-   "headerChecked": true,
-   "genres": []
   },
   {
    "id": "steam-1286830",
@@ -420,16 +398,48 @@
    ]
   },
   {
-   "id": "steam-2074920",
-   "title": "The First Descendant",
-   "url": "https://store.steampowered.com/app/2074920/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/defeb6250e6fafc1fec7967914c28b9715d6e639/header.jpg?t=1797403569",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2074920/1cbef62820645bee4ad429a71048d689ecb4558d/capsule_sm_120.jpg?t=1797403569",
+   "id": "steam-1973530",
+   "title": "Limbus Company",
+   "url": "https://store.steampowered.com/app/1973530/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1792746022",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1973530/capsule_sm_120.jpg?t=1797596506",
+   "headerChecked": true,
+   "genres": []
+  },
+  {
+   "id": "steam-1449850",
+   "title": "Yu-Gi-Oh! Master Duel",
+   "url": "https://store.steampowered.com/app/1449850/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/3dabbf618664c7a561202771e3754b6690949159/header.jpg?t=1788064919",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449850/cc22c3ceaa31b5fc073dd32d237acc65a9efde6d/capsule_sm_120.jpg?t=1793252158",
+   "headerChecked": true,
+   "genres": [
+    "Simuladores",
+    "Estrategia"
+   ]
+  },
+  {
+   "id": "steam-1818450",
+   "title": "STALZONE",
+   "url": "https://store.steampowered.com/app/1818450/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818450/03ac3c6b881ac2c344fb465bfec8a707d24f33a9/header.jpg?t=1796813736",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1818450/fd1772050e65effa6ec4d0dc698c41617b46042d/capsule_sm_120.jpg?t=1797021203",
    "headerChecked": true,
    "genres": [
     "Acción",
-    "Aventura",
+    "Multijugador masivo",
     "Rol"
+   ]
+  },
+  {
+   "id": "steam-2073850",
+   "title": "THE FINALS",
+   "url": "https://store.steampowered.com/app/2073850/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796292146",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2073850/f68c29ce93dd6eedf9d3c71c26a122e87a1c14c3/capsule_sm_120.jpg?t=1796896659",
+   "headerChecked": true,
+   "genres": [
+    "Acción"
    ]
   },
   {
@@ -446,27 +456,16 @@
    ]
   },
   {
-   "id": "steam-1476970",
-   "title": "IdleOn - The Idle RPG",
-   "url": "https://store.steampowered.com/app/1476970/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476970/header.jpg?t=1783034427",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1476970/6c5ebda02c5a3ee53ed0ce584e9b4db2a8f3909a/capsule_sm_120.jpg?t=1783034427",
+   "id": "steam-2074920",
+   "title": "The First Descendant",
+   "url": "https://store.steampowered.com/app/2074920/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/defeb6250e6fafc1fec7967914c28b9715d6e639/header.jpg?t=1797403569",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2074920/1cbef62820645bee4ad429a71048d689ecb4558d/capsule_sm_120.jpg?t=1797403569",
    "headerChecked": true,
    "genres": [
+    "Acción",
     "Aventura",
-    "Casual",
-    "Indie"
-   ]
-  },
-  {
-   "id": "steam-2073850",
-   "title": "THE FINALS",
-   "url": "https://store.steampowered.com/app/2073850/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796292146",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2073850/f68c29ce93dd6eedf9d3c71c26a122e87a1c14c3/capsule_sm_120.jpg?t=1796896659",
-   "headerChecked": true,
-   "genres": [
-    "Acción"
+    "Rol"
    ]
   },
   {
@@ -483,14 +482,15 @@
    ]
   },
   {
-   "id": "steam-223750",
-   "title": "DCS World Steam Edition",
-   "url": "https://store.steampowered.com/app/223750/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223750/header.jpg?t=1797513665",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/223750/capsule_sm_120.jpg?t=1797611872",
+   "id": "steam-291550",
+   "title": "Brawlhalla",
+   "url": "https://store.steampowered.com/app/291550/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/7245c29fd18d60653b045b58de68aa8c4e097b1c/header_alt_assets_14.jpg?t=1796849878",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/291550/4e49c78b97c238a47e00fdbd3505b6e09d6a8e2b/capsule_sm_120_alt_assets_14.jpg?t=1796849878",
    "headerChecked": true,
    "genres": [
-    "Simuladores"
+    "Acción",
+    "Indie"
    ]
   }
  ]
