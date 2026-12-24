@@ -1,17 +1,30 @@
 {
- "updatedAt": "2026-12-24T11:39:30Z",
+ "updatedAt": "2026-12-24T18:54:01Z",
  "items": [
   {
-   "id": "gp-3907",
-   "title": "Fortune Seller",
+   "id": "gp-3909",
+   "title": "Calico",
+   "type": "game",
+   "group": "epic",
+   "platforms": "Epic Games Store, Android, iOS",
+   "worth": "$11.99",
+   "endsOn": "2026-12-31",
+   "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
+   "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
+   "firstSeen": "2026-12-24T18:54:01Z",
+   "active": true
+  },
+  {
+   "id": "gp-3908",
+   "title": "Sea of Stars: Sunset Edition",
    "type": "game",
    "group": "epic",
    "platforms": "PC, Epic Games Store",
-   "worth": "$6.99",
-   "endsOn": "2026-12-24",
-   "image": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg",
-   "url": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
-   "firstSeen": "2026-12-23T19:05:47Z",
+   "worth": "$34.99",
+   "endsOn": "2026-12-25",
+   "image": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg",
+   "url": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
+   "firstSeen": "2026-12-24T18:54:01Z",
    "active": true
   },
   {
@@ -38,19 +51,6 @@
    "image": "https://www.gamerpower.com/offers/1b/6b29eabd38e96.jpg",
    "url": "https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway",
    "firstSeen": "2026-12-22T11:44:19Z",
-   "active": true
-  },
-  {
-   "id": "gp-3889",
-   "title": "The Dark Meadow",
-   "type": "game",
-   "group": "epic",
-   "platforms": "Epic Games Store, Android, iOS",
-   "worth": "$5.99",
-   "endsOn": "2026-12-24",
-   "image": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
-   "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
-   "firstSeen": "2026-12-17T20:37:38Z",
    "active": true
   },
   {
@@ -325,6 +325,32 @@
    "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
    "firstSeen": "2026-10-26T19:15:59Z",
    "active": true
+  },
+  {
+   "id": "gp-3907",
+   "title": "Fortune Seller",
+   "type": "game",
+   "group": "epic",
+   "platforms": "PC, Epic Games Store",
+   "worth": "$6.99",
+   "endsOn": "2026-12-24",
+   "image": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg",
+   "url": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
+   "firstSeen": "2026-12-23T19:05:47Z",
+   "active": false
+  },
+  {
+   "id": "gp-3889",
+   "title": "The Dark Meadow",
+   "type": "game",
+   "group": "epic",
+   "platforms": "Epic Games Store, Android, iOS",
+   "worth": "$5.99",
+   "endsOn": "2026-12-24",
+   "image": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
+   "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
+   "firstSeen": "2026-12-17T20:37:38Z",
+   "active": false
   },
   {
    "id": "gp-3878",
