@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T11:37:36Z",
+ "updatedAt": "2026-12-25T18:47:49Z",
  "apps": {
   "571310": {
    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571310/library_600x900.jpg?t=1726132098",
@@ -3370,28 +3370,6 @@
    "deck": "verified",
    "at": "2026-12-18T05:34:02Z"
   },
-  "215530": {
-   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/215530/library_600x900.jpg?t=1573827571",
-   "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/215530/library_hero.jpg?t=1573827571",
-   "reviews": {
-    "label": "Muy positivas",
-    "pct": 83,
-    "count": 7773
-   },
-   "deck": "unsupported",
-   "at": "2026-12-18T05:34:02Z"
-  },
-  "251430": {
-   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/251430/library_600x900.jpg?t=1717679220",
-   "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/251430/library_hero.jpg?t=1717679220",
-   "reviews": {
-    "label": "Muy positivas",
-    "pct": 87,
-    "count": 944
-   },
-   "deck": "verified",
-   "at": "2026-12-18T05:34:02Z"
-  },
   "8000": {
    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8000/library_600x900.jpg?t=1729009457",
    "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8000/library_hero.jpg?t=1729009457",
@@ -4304,6 +4282,28 @@
    },
    "deck": "playable",
    "at": "2026-12-25T11:37:36Z"
+  },
+  "363600": {
+   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/363600/library_600x900.jpg?t=1789475246",
+   "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/363600/library_hero.jpg?t=1789475246",
+   "reviews": {
+    "label": "Mayormente positivas",
+    "pct": 71,
+    "count": 1195
+   },
+   "deck": "playable",
+   "at": "2026-12-25T18:47:49Z"
+  },
+  "212410": {
+   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212410/portrait.png?t=1654696247",
+   "hero": "",
+   "reviews": {
+    "label": "Variadas",
+    "pct": 61,
+    "count": 462
+   },
+   "deck": null,
+   "at": "2026-12-25T18:47:49Z"
   }
  }
 }

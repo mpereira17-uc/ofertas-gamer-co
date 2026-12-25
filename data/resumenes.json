@@ -1,6 +1,327 @@
 {
  "semanas": [
   {
+   "week": "2026-S52",
+   "date": "2026-12-25T18:47:49Z",
+   "label": "25 de diciembre de 2026",
+   "free": [
+    {
+     "id": "epic-b147a2be906141109b85a94b5a8d54e0-2026-12-26",
+     "title": "DEATHLOOP",
+     "store": "Epic Games Store",
+     "storeId": "epic",
+     "currentPrice": 0,
+     "currency": "COP",
+     "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+     "destinationUrl": "https://store.epicgames.com/es-ES/p/deathloop",
+     "officialUrl": "https://store.epicgames.com/es-ES/p/deathloop",
+     "affiliate": false,
+     "expiresAt": "2026-12-26T16:00:00.000Z",
+     "regions": [
+      "CO"
+     ]
+    }
+   ],
+   "deals": [
+    {
+     "id": "cs-227942-1-3.99",
+     "title": "Disco Elysium - The Final Cut",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 8900,
+     "originalPrice": 89000,
+     "currency": "COP",
+     "discountPercentage": 90,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406",
+     "destinationUrl": "https://store.steampowered.com/app/632470/",
+     "officialUrl": "https://store.steampowered.com/app/632470/",
+     "affiliate": false,
+     "expiresAt": "2027-01-04T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-146697-1-3.99",
+     "title": "Divinity: Original Sin - Enhanced Edition",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 7500,
+     "originalPrice": 75000,
+     "currency": "COP",
+     "discountPercentage": 90,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/capsule_231x87.jpg?t=1765505119",
+     "destinationUrl": "https://store.steampowered.com/app/373420/",
+     "officialUrl": "https://store.steampowered.com/app/373420/",
+     "affiliate": false,
+     "expiresAt": "2027-01-04T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-220484-1-2.99",
+     "title": "Against the Storm",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 5990,
+     "originalPrice": 59900,
+     "currency": "COP",
+     "discountPercentage": 90,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1336490/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1336490/5fb8a36f5913c8c179d1344d205d3319dc08e9d2/capsule_231x87.jpg?t=1797516394",
+     "destinationUrl": "https://store.steampowered.com/app/1336490/",
+     "officialUrl": "https://store.steampowered.com/app/1336490/",
+     "affiliate": false,
+     "expiresAt": "2027-01-04T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-102249-1-1.99",
+     "title": "Deus Ex: Human Revolution - Director's Cut",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 6760,
+     "originalPrice": 67600,
+     "currency": "COP",
+     "discountPercentage": 90,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099",
+     "destinationUrl": "https://store.steampowered.com/app/238010/",
+     "officialUrl": "https://store.steampowered.com/app/238010/",
+     "affiliate": false,
+     "expiresAt": "2027-01-04T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-109746-1-1.99",
+     "title": "Metro 2033 Redux",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 7498,
+     "originalPrice": 74989,
+     "currency": "COP",
+     "discountPercentage": 90,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167",
+     "destinationUrl": "https://store.steampowered.com/app/286690/",
+     "officialUrl": "https://store.steampowered.com/app/286690/",
+     "affiliate": false,
+     "expiresAt": "2027-01-04T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-61-1-2.99",
+     "title": "Sid Meier's Civilization V",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 6000,
+     "originalPrice": 60000,
+     "currency": "COP",
+     "discountPercentage": 90,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/5dd4fc8fbc4178db8666e79b22df07858b645e46/capsule_231x87.jpg?t=1797629701",
+     "destinationUrl": "https://store.steampowered.com/app/8930/",
+     "officialUrl": "https://store.steampowered.com/app/8930/",
+     "affiliate": false,
+     "expiresAt": "2027-01-04T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-295869-1-7.49",
+     "title": "FINAL FANTASY VII REBIRTH",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 27000,
+     "originalPrice": 180000,
+     "currency": "COP",
+     "discountPercentage": 85,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909400/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909400/61fda2e598f865ba6e985830661b98f3167e4ccc/capsule_231x87.jpg?t=1793774936",
+     "destinationUrl": "https://store.steampowered.com/app/2909400/",
+     "officialUrl": "https://store.steampowered.com/app/2909400/",
+     "affiliate": false,
+     "expiresAt": "2027-01-04T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-75-1-1.99",
+     "title": "Half-Life",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 4900,
+     "originalPrice": 24499,
+     "currency": "COP",
+     "discountPercentage": 80,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70/25bee0c9572a4f0dc4de6c773c54d067a4204760/capsule_231x87.jpg?t=1745368462",
+     "destinationUrl": "https://store.steampowered.com/app/70/",
+     "officialUrl": "https://store.steampowered.com/app/70/",
+     "affiliate": false,
+     "expiresAt": "2027-01-04T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-59-1-1.99",
+     "title": "Half-Life 2",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 4900,
+     "originalPrice": 24499,
+     "currency": "COP",
+     "discountPercentage": 80,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/951c6aca52bf32d7c95e9f8b3c04fa95e9a735ea/capsule_231x87.jpg?t=1745368545",
+     "destinationUrl": "https://store.steampowered.com/app/220/",
+     "officialUrl": "https://store.steampowered.com/app/220/",
+     "affiliate": false,
+     "expiresAt": "2027-01-04T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    },
+    {
+     "id": "cs-36-1-1.99",
+     "title": "Portal 2",
+     "store": "Steam",
+     "storeId": "steam",
+     "currentPrice": 4900,
+     "originalPrice": 24499,
+     "currency": "COP",
+     "discountPercentage": 80,
+     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/header.jpg",
+     "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/bd23943dcd0280aa2cdc066e2f86d2185cfd4cce/capsule_231x87.jpg?t=1790187113",
+     "destinationUrl": "https://store.steampowered.com/app/620/",
+     "officialUrl": "https://store.steampowered.com/app/620/",
+     "affiliate": false,
+     "expiresAt": "2027-01-04T18:00:00Z",
+     "regions": [
+      "CO"
+     ]
+    }
+   ],
+   "games": [
+    {
+     "id": "steam-3764180",
+     "title": "Lone City",
+     "date": "2026-12-31",
+     "precision": "day",
+     "platforms": [
+      "Windows"
+     ],
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Indie"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764180/7bfcdc53d865a29d5460432cf6032757535b54ff/header.jpg?t=1797505394",
+     "url": "https://store.steampowered.com/app/3764180/",
+     "store": "Steam"
+    },
+    {
+     "id": "steam-5783200",
+     "title": "Boom and Bust: A Minister's Dilemma",
+     "date": "2026-12-26",
+     "precision": "day",
+     "platforms": [
+      "Windows",
+      "Mac",
+      "Linux"
+     ],
+     "genres": [
+      "Indie",
+      "Simuladores",
+      "Estrategia"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/33737022337ec9e07fcb9f1d3a3968c23162cee1/header.jpg?t=1798062460",
+     "url": "https://store.steampowered.com/app/5783200/",
+     "store": "Steam"
+    },
+    {
+     "id": "steam-4959040",
+     "title": "How To Get A Goth GF: 101",
+     "date": "2026-12-29",
+     "precision": "day",
+     "platforms": [
+      "Windows"
+     ],
+     "genres": [
+      "Aventura",
+      "Casual",
+      "Indie"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959040/57d6f9dac11a38561c6480c766b1ccd358ca0889/header.jpg?t=1798121170",
+     "url": "https://store.steampowered.com/app/4959040/",
+     "store": "Steam"
+    },
+    {
+     "id": "steam-5186140",
+     "title": "Wishknot",
+     "date": "2026-12-25",
+     "precision": "day",
+     "platforms": [
+      "Windows",
+      "Mac"
+     ],
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Indie"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186140/abffa53a14a4e01414a0cbec260a8ec8e2f77b38/header.jpg?t=1793113177",
+     "url": "https://store.steampowered.com/app/5186140/",
+     "store": "Steam"
+    },
+    {
+     "id": "steam-5785770",
+     "title": "A Lot of Snow",
+     "date": "2026-12-25",
+     "precision": "day",
+     "platforms": [
+      "Windows"
+     ],
+     "genres": [
+      "Indie",
+      "Simuladores"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785770/693e532be371a29f8400902dd667e44ffc28764c/header.jpg?t=1798145623",
+     "url": "https://store.steampowered.com/app/5785770/",
+     "store": "Steam"
+    },
+    {
+     "id": "steam-5804740",
+     "title": "Dome Sweet Dome",
+     "date": "2026-12-25",
+     "precision": "day",
+     "platforms": [
+      "Windows"
+     ],
+     "genres": [
+      "Casual",
+      "Indie",
+      "Simuladores"
+     ],
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804740/64e27e640389810c12b593da1c5637b2e5b9910d/header.jpg?t=1797872710",
+     "url": "https://store.steampowered.com/app/5804740/",
+     "store": "Steam"
+    }
+   ]
+  },
+  {
    "week": "2026-S51",
    "date": "2026-12-18T15:05:47Z",
    "label": "18 de diciembre de 2026",
