@@ -7,38 +7,8 @@ X-WR-CALNAME:Lanzamientos de juegos (Ofertas Gamer CO)
 X-WR-TIMEZONE:America/Bogota
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:steam-5186140@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:🎮 Sale Wishknot
-DESCRIPTION:Windows\, Mac. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-wishknot.html
-URL:https://ofertas-gamer-co.pages.dev/juego-wishknot.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:steam-5785770@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:🎮 Sale A Lot of Snow
-DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-a-lot-of-snow.html
-URL:https://ofertas-gamer-co.pages.dev/juego-a-lot-of-snow.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:steam-5804740@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:🎮 Sale Dome Sweet Dome
-DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-dome-sweet-dome.html
-URL:https://ofertas-gamer-co.pages.dev/juego-dome-sweet-dome.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:steam-5789790@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🎮 Sale The Rite of Quellath
@@ -48,7 +18,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4074240@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🎮 Sale Combo Smith
@@ -58,7 +28,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-5783200@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:🎮 Sale Boom and Bust: A Minister's Dilemma
@@ -68,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4154290@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🎮 Sale REC in Peace
@@ -78,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-5282060@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🎮 Sale Fashion Mall Story
@@ -87,8 +57,188 @@ URL:https://ofertas-gamer-co.pages.dev/juego-fashion-mall-story.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:steam-5521920@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale Sift Happens: Idle Beach Treasure
+DESCRIPTION:Windows\, Mac. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-sift-happens-idle-beach-treasure.html
+URL:https://ofertas-gamer-co.pages.dev/juego-sift-happens-idle-beach-treasure.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5575500@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale Warship Arsenal
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-warship-arsenal.html
+URL:https://ofertas-gamer-co.pages.dev/juego-warship-arsenal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5800290@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale Tácticas de Astra
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-tacticas-de-astra.html
+URL:https://ofertas-gamer-co.pages.dev/juego-tacticas-de-astra.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5674030@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale Elsher
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-elsher.html
+URL:https://ofertas-gamer-co.pages.dev/juego-elsher.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5066730@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale Look Again
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-look-again.html
+URL:https://ofertas-gamer-co.pages.dev/juego-look-again.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-4591530@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale Star Colony
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-star-colony.html
+URL:https://ofertas-gamer-co.pages.dev/juego-star-colony.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5781860@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale Shhh! Babanne's Junkyard
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-shhh-babanne-s-junkyard.html
+URL:https://ofertas-gamer-co.pages.dev/juego-shhh-babanne-s-junkyard.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-4982050@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale CURSECADE: Pachinko Roguelite
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-cursecade-pachinko-roguelite.html
+URL:https://ofertas-gamer-co.pages.dev/juego-cursecade-pachinko-roguelite.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5795550@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale 『   』하지 않으면 나가지 못하는 방
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-oferta.html
+URL:https://ofertas-gamer-co.pages.dev/juego-oferta.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5707380@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale Australian Rules Football Manager 2027
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-australian-rules-football-manager-2027.html
+URL:https://ofertas-gamer-co.pages.dev/juego-australian-rules-football-manager-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5335700@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale 深緑の雫の中で
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-oferta-5335700.html
+URL:https://ofertas-gamer-co.pages.dev/juego-oferta-5335700.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-3954480@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale 退款模拟器
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-oferta-3954480.html
+URL:https://ofertas-gamer-co.pages.dev/juego-oferta-3954480.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5659210@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale 国序总署：调查部
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-oferta-5659210.html
+URL:https://ofertas-gamer-co.pages.dev/juego-oferta-5659210.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5793540@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale LiangYu
+DESCRIPTION:Windows\, Mac. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-liangyu.html
+URL:https://ofertas-gamer-co.pages.dev/juego-liangyu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5767060@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale Moon & Blade
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-moon-blade.html
+URL:https://ofertas-gamer-co.pages.dev/juego-moon-blade.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5794200@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale Horde Rider
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-horde-rider.html
+URL:https://ofertas-gamer-co.pages.dev/juego-horde-rider.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-3661680@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale Brink of Broken
+DESCRIPTION:Windows\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-brink-of-broken.html
+URL:https://ofertas-gamer-co.pages.dev/juego-brink-of-broken.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5884760@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎮 Sale 微光大胃口
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-oferta-5884760.html
+URL:https://ofertas-gamer-co.pages.dev/juego-oferta-5884760.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:steam-5283140@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:🎮 Sale WHAT THE BOOM AM I?
@@ -97,8 +247,418 @@ URL:https://ofertas-gamer-co.pages.dev/juego-what-the-boom-am-i.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:steam-4374750@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Bound By Fate - Cursed Soulmates
+DESCRIPTION:Windows\, Mac\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-bound-by-fate-cursed-soulmates.html
+URL:https://ofertas-gamer-co.pages.dev/juego-bound-by-fate-cursed-soulmates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5471130@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Sewer Rat
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-sewer-rat.html
+URL:https://ofertas-gamer-co.pages.dev/juego-sewer-rat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5374380@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale She's Coming Over & My Place is a Dump!
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-she-s-coming-over-my-place-is-a-dump.html
+URL:https://ofertas-gamer-co.pages.dev/juego-she-s-coming-over-my-place-is-a-dump.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-1376880@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Ultimate Hunting®
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-ultimate-hunting.html
+URL:https://ofertas-gamer-co.pages.dev/juego-ultimate-hunting.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5686500@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Pavés - Riot and protest simulator
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-paves-riot-and-protest-simulator.html
+URL:https://ofertas-gamer-co.pages.dev/juego-paves-riot-and-protest-simulator.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5787260@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Do the Dishes - Tidy Up the Restaurant
+DESCRIPTION:Windows\, Mac\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-do-the-dishes-tidy-up-the-restaurant.html
+URL:https://ofertas-gamer-co.pages.dev/juego-do-the-dishes-tidy-up-the-restaurant.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5795260@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale ¡Desteje esta isla!
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-desteje-esta-isla.html
+URL:https://ofertas-gamer-co.pages.dev/juego-desteje-esta-isla.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5803840@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale 10 Billion Mosquitoes
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-10-billion-mosquitoes.html
+URL:https://ofertas-gamer-co.pages.dev/juego-10-billion-mosquitoes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-4956700@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale My Daughter Remilia
+DESCRIPTION:Windows\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-my-daughter-remilia.html
+URL:https://ofertas-gamer-co.pages.dev/juego-my-daughter-remilia.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-4602450@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Void Strike
+DESCRIPTION:Windows\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-void-strike.html
+URL:https://ofertas-gamer-co.pages.dev/juego-void-strike.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-4228670@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale 天空街のエウディア
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-oferta-4228670.html
+URL:https://ofertas-gamer-co.pages.dev/juego-oferta-4228670.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5783710@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale 借光 (Borrowed Glow)
+DESCRIPTION:Windows\, Mac\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-borrowed-glow.html
+URL:https://ofertas-gamer-co.pages.dev/juego-borrowed-glow.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5843550@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Frostline: Rescue Train
+DESCRIPTION:Windows\, Mac. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-frostline-rescue-train.html
+URL:https://ofertas-gamer-co.pages.dev/juego-frostline-rescue-train.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5791240@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale La Jolla
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-la-jolla.html
+URL:https://ofertas-gamer-co.pages.dev/juego-la-jolla.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5698280@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Frontier Carnage
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-frontier-carnage.html
+URL:https://ofertas-gamer-co.pages.dev/juego-frontier-carnage.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-4568480@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Romance of Fangs: Part 1
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-romance-of-fangs-part-1.html
+URL:https://ofertas-gamer-co.pages.dev/juego-romance-of-fangs-part-1.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5419050@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Black Brew Simulator: Prologue
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-black-brew-simulator-prologue.html
+URL:https://ofertas-gamer-co.pages.dev/juego-black-brew-simulator-prologue.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5773110@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale CORE SIEGE
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-core-siege.html
+URL:https://ofertas-gamer-co.pages.dev/juego-core-siege.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5792110@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale MELT.exe
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-melt-exe.html
+URL:https://ofertas-gamer-co.pages.dev/juego-melt-exe.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-4085280@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale 噼啪碎碎砖
+DESCRIPTION:Windows\, Mac. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-oferta-4085280.html
+URL:https://ofertas-gamer-co.pages.dev/juego-oferta-4085280.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5589210@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Reino de los nonogramas
+DESCRIPTION:Windows\, Mac. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-reino-de-los-nonogramas.html
+URL:https://ofertas-gamer-co.pages.dev/juego-reino-de-los-nonogramas.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5659320@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale 心態崩了模擬器
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-oferta-5659320.html
+URL:https://ofertas-gamer-co.pages.dev/juego-oferta-5659320.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-3952010@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Jump Frog
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-jump-frog.html
+URL:https://ofertas-gamer-co.pages.dev/juego-jump-frog.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5592860@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Last Backup: A Digital Legacy Story
+DESCRIPTION:Windows\, Mac. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-last-backup-a-digital-legacy-story.html
+URL:https://ofertas-gamer-co.pages.dev/juego-last-backup-a-digital-legacy-story.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5811120@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale NEONOVA Puzzle: Yellow
+DESCRIPTION:Windows\, Mac\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-neonova-puzzle-yellow.html
+URL:https://ofertas-gamer-co.pages.dev/juego-neonova-puzzle-yellow.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5572880@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Feed All to a Black Hole
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-feed-all-to-a-black-hole.html
+URL:https://ofertas-gamer-co.pages.dev/juego-feed-all-to-a-black-hole.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5837260@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale RETROPULSE Lunar
+DESCRIPTION:Windows\, Mac\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-retropulse-lunar.html
+URL:https://ofertas-gamer-co.pages.dev/juego-retropulse-lunar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5653360@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Whity Falls
+DESCRIPTION:Windows\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-whity-falls.html
+URL:https://ofertas-gamer-co.pages.dev/juego-whity-falls.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5792500@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Escalation: Storm the Fort
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-escalation-storm-the-fort.html
+URL:https://ofertas-gamer-co.pages.dev/juego-escalation-storm-the-fort.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5553060@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Sylvestar Sleuth: Space Mystery
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-sylvestar-sleuth-space-mystery.html
+URL:https://ofertas-gamer-co.pages.dev/juego-sylvestar-sleuth-space-mystery.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-3471780@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Space Opera
+DESCRIPTION:Windows\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-space-opera.html
+URL:https://ofertas-gamer-co.pages.dev/juego-space-opera.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5679530@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Sporefall
+DESCRIPTION:Windows\, Mac\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-sporefall.html
+URL:https://ofertas-gamer-co.pages.dev/juego-sporefall.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5715880@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Loot Eater
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-loot-eater.html
+URL:https://ofertas-gamer-co.pages.dev/juego-loot-eater.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5808580@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Count Your Sheep
+DESCRIPTION:Windows\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-count-your-sheep.html
+URL:https://ofertas-gamer-co.pages.dev/juego-count-your-sheep.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5347230@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Neural Void : Vesper_Sys
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-neural-void-vesper-sys.html
+URL:https://ofertas-gamer-co.pages.dev/juego-neural-void-vesper-sys.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5798150@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Cash on the Loose
+DESCRIPTION:Windows\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-cash-on-the-loose.html
+URL:https://ofertas-gamer-co.pages.dev/juego-cash-on-the-loose.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5771350@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale LifeSim: Life Simulator
+DESCRIPTION:Windows\, Mac. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-lifesim-life-simulator.html
+URL:https://ofertas-gamer-co.pages.dev/juego-lifesim-life-simulator.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5792010@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale TM: 14-in-1 3D No-Code Game Engine Studio
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-tm-14-in-1-3d-no-code-game-engine-studio.html
+URL:https://ofertas-gamer-co.pages.dev/juego-tm-14-in-1-3d-no-code-game-engine-studio.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5798500@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Fab Spool
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-fab-spool.html
+URL:https://ofertas-gamer-co.pages.dev/juego-fab-spool.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5082480@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale EMOLDAU-Fairy-
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-emoldau-fairy.html
+URL:https://ofertas-gamer-co.pages.dev/juego-emoldau-fairy.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5698220@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎮 Sale Supermarket Clean Up 2027
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-supermarket-clean-up-2027.html
+URL:https://ofertas-gamer-co.pages.dev/juego-supermarket-clean-up-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:steam-4959040@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:🎮 Sale How To Get A Goth GF: 101
@@ -108,7 +668,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3977770@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:🎮 Sale Tiara
@@ -117,8 +677,48 @@ URL:https://ofertas-gamer-co.pages.dev/juego-tiara.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:steam-4482970@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:🎮 Sale Overbooked
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-overbooked.html
+URL:https://ofertas-gamer-co.pages.dev/juego-overbooked.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5695060@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:🎮 Sale No More BzZz
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-no-more-bzzz.html
+URL:https://ofertas-gamer-co.pages.dev/juego-no-more-bzzz.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-5110300@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:🎮 Sale リサイクルショップ回向
+DESCRIPTION:Windows\, Mac. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-oferta-5110300.html
+URL:https://ofertas-gamer-co.pages.dev/juego-oferta-5110300.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-4733370@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🎮 Sale ディメンション凸ラバース!!
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-oferta-4733370.html
+URL:https://ofertas-gamer-co.pages.dev/juego-oferta-4733370.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:steam-3764180@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🎮 Sale Lone City
@@ -127,8 +727,38 @@ URL:https://ofertas-gamer-co.pages.dev/juego-lone-city.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:steam-5588000@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:🎮 Sale AFK Throne
+DESCRIPTION:Windows\, Mac\, Linux. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-afk-throne.html
+URL:https://ofertas-gamer-co.pages.dev/juego-afk-throne.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-3959230@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:🎮 Sale Daisy la Fleur
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-daisy-la-fleur.html
+URL:https://ofertas-gamer-co.pages.dev/juego-daisy-la-fleur.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:steam-4362490@ofertas-gamer-co
+DTSTAMP:20261226T001148Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🎮 Sale 99 NIGHTS IN THE APOCALYPSE
+DESCRIPTION:Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-99-nights-in-the-apocalypse.html
+URL:https://ofertas-gamer-co.pages.dev/juego-99-nights-in-the-apocalypse.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:steam-5456650@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:🎮 Sale Love Love Netanyahu
@@ -138,7 +768,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2295170@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:🎮 Sale Emberville
@@ -148,7 +778,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3660710@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:🎮 Sale Armatus
@@ -158,7 +788,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-5586390@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:🎮 Sale Can We Cook?
@@ -168,7 +798,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3680170@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:🎮 Sale Mortuus
@@ -178,7 +808,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-5604610@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:🎮 Sale ALL PASSENGERS BUCKLE UP
@@ -188,7 +818,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3751230@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎮 Sale Danganronpa 2x2
@@ -198,7 +828,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-5577160@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎮 Sale Untangle The Internet
@@ -208,7 +838,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4814120@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:🎮 Sale ANANTA
@@ -218,7 +848,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4260840@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:🎮 Sale STRANGER THAN HEAVEN
@@ -228,7 +858,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-1637460@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🎮 Sale TankRat
@@ -238,7 +868,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-5072600@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:🎮 Sale Family Time
@@ -248,7 +878,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3438920@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:🎮 Sale VOID DIVER: Escape from the Abyss
@@ -258,7 +888,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3517740@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:🎮 Sale Frostrail
@@ -268,7 +898,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3078150@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:🎮 Sale Hawthorn
@@ -278,7 +908,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-1846700@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:🎮 Sale Witchbrook
@@ -288,7 +918,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wd-Q140036775@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:🎮 Sale Until Dawn 2
@@ -298,7 +928,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3710600@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:🎮 Sale Warhammer 40\,000: Dark Heresy
@@ -308,7 +938,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wd-Q141391458@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:🎮 Sale Metroid Ravenous
@@ -318,7 +948,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2155070@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:🎮 Sale Fate/EXTRA Record
@@ -328,7 +958,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-1853440@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:🎮 Sale Tropico 7
@@ -338,17 +968,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4078190@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:🎮 Sale The Streamer's Alt Account Labyrinth
-DESCRIPTION:Mac\, Switch\, Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-the-streamer-s-alt-account-labyrinth.html
+DESCRIPTION:Switch\, Mac\, Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-the-streamer-s-alt-account-labyrinth.html
 URL:https://ofertas-gamer-co.pages.dev/juego-the-streamer-s-alt-account-labyrinth.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2590240@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:🎮 Sale METRO 2039
@@ -358,7 +988,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4214960@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:🎮 Sale Romancing SaGa 3: Destinies United
@@ -368,7 +998,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2849490@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:🎮 Sale Outward 2
@@ -378,7 +1008,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3558670@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:🎮 Sale Tomb Raider: Legacy of Atlantis
@@ -388,7 +1018,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3371050@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:🎮 Sale Zeverland
@@ -398,7 +1028,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2963950@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:🎮 Sale Persona 4 Revival
@@ -408,7 +1038,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2842310@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:🎮 Sale Among Us Story: On Guard
@@ -418,7 +1048,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2769570@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:🎮 Sale Fable
@@ -428,7 +1058,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4532500@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:🎮 Sale Atelier Karia: The Night Kingdom & the Guide of Memories
@@ -438,7 +1068,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-1340720@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:🎮 Sale State of Decay 3
@@ -448,7 +1078,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wd-Q141391404@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:🎮 Sale Kirby and the World Beyond
@@ -458,7 +1088,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4507990@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:🎮 Sale Wo Long 2: Wings of Ember
@@ -468,7 +1098,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-1963680@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:🎮 Sale GUNDAM ROGUE ORBIT
@@ -478,7 +1108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3255110@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:🎮 Sale Grave Seasons
@@ -488,7 +1118,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2239710@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎮 Sale Into the Dead: Our Darkest Days
@@ -498,7 +1128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-1173980@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎮 Sale Shadow of the Road
@@ -508,7 +1138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2141130@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:🎮 Sale Road Kings
@@ -518,7 +1148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wd-Q133804433@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:🎮 Sale The Duskbloods
@@ -528,7 +1158,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4905780@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:🎮 Sale The Apothecary Diaries: The False Imperial Brother
@@ -538,17 +1168,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wd-Q140479488@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:🎮 Sale Sentimental Graffiti Re
-DESCRIPTION:Switch\, PlayStation. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-sentimental-graffiti-re.html
+DESCRIPTION:PlayStation\, Switch. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-sentimental-graffiti-re.html
 URL:https://ofertas-gamer-co.pages.dev/juego-sentimental-graffiti-re.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3295000@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:🎮 Sale ReVamp
@@ -558,7 +1188,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4245560@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:🎮 Sale Spyro™: A Realm Beyond
@@ -568,7 +1198,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-3230960@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:🎮 Sale EXODUS
@@ -578,7 +1208,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4354570@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:🎮 Sale FINAL FANTASY VII REVELATION
@@ -588,7 +1218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2153760@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:🎮 Sale Stronghold 4
@@ -598,17 +1228,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4113000@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:🎮 Sale Melty Blood: Twi-Lumina
-DESCRIPTION:PlayStation\, Switch\, Xbox\, Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-melty-blood-twi-lumina.html
+DESCRIPTION:Switch\, PlayStation\, Xbox\, Windows. La fecha puede cambiar. https://ofertas-gamer-co.pages.dev/juego-melty-blood-twi-lumina.html
 URL:https://ofertas-gamer-co.pages.dev/juego-melty-blood-twi-lumina.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4266320@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:🎮 Sale Injustice 3
@@ -618,7 +1248,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4717850@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:🎮 Sale Magical Girl Taboo Village
@@ -628,7 +1258,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2376260@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:🎮 Sale Mariachi Legends
@@ -638,7 +1268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2017940@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:🎮 Sale Pony Island 2: Panda Circus
@@ -648,7 +1278,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4767480@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:🎮 Sale Lords of the Fallen II
@@ -658,7 +1288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wd-Q140036783@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:🎮 Sale God of War Laufey
@@ -668,7 +1298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-2411680@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:🎮 Sale Back 4 Blood 2
@@ -678,7 +1308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-4045720@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:🎮 Sale Squadron 42
@@ -688,7 +1318,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:steam-1687540@ofertas-gamer-co
-DTSTAMP:20261225T184749Z
+DTSTAMP:20261226T001148Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:🎮 Sale Showa American Story
