@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T15:25:38Z",
+ "updatedAt": "2026-12-27T20:44:10Z",
  "apps": {
   "571310": {
    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571310/library_600x900.jpg?t=1726132098",
@@ -3227,28 +3227,6 @@
    "deck": "verified",
    "at": "2026-12-18T05:34:02Z"
   },
-  "205650": {
-   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205650/library_600x900.jpg?t=1689178759",
-   "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205650/library_hero.jpg?t=1689178759",
-   "reviews": {
-    "label": "Muy positivas",
-    "pct": 80,
-    "count": 3288
-   },
-   "deck": "playable",
-   "at": "2026-12-18T05:34:02Z"
-  },
-  "307670": {
-   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/307670/library_600x900.jpg?t=1710326919",
-   "hero": "",
-   "reviews": {
-    "label": "Mayormente positivas",
-    "pct": 74,
-    "count": 4115
-   },
-   "deck": "playable",
-   "at": "2026-12-18T05:34:02Z"
-  },
   "396900": {
    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396900/43e883b44b7954f8e2e2098ce89cd35126b55d97/library_capsule.jpg?t=1797508971",
    "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396900/ea99d0b0b7ee7f7aa16dfaaff524162427f6c554/library_hero.jpg?t=1797508971",
@@ -4194,6 +4172,28 @@
    },
    "deck": "playable",
    "at": "2026-12-27T15:25:38Z"
+  },
+  "212410": {
+   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/212410/portrait.png?t=1654696247",
+   "hero": "",
+   "reviews": {
+    "label": "Variadas",
+    "pct": 60,
+    "count": 464
+   },
+   "deck": null,
+   "at": "2026-12-27T20:44:10Z"
+  },
+  "1458300": {
+   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1458300/library_600x900.jpg?t=1768413923",
+   "hero": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1458300/library_hero.jpg?t=1768413923",
+   "reviews": {
+    "label": "Muy positivas",
+    "pct": 94,
+    "count": 158
+   },
+   "deck": "verified",
+   "at": "2026-12-27T20:44:10Z"
   }
  }
 }
