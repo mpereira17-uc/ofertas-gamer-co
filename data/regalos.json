@@ -1,6 +1,19 @@
 {
- "updatedAt": "2026-12-28T06:53:12Z",
+ "updatedAt": "2026-12-28T19:12:03Z",
  "items": [
+  {
+   "id": "gp-609",
+   "title": "Alien: Isolation",
+   "type": "game",
+   "group": "epic",
+   "platforms": "PC, Epic Games Store",
+   "worth": "$39.99",
+   "endsOn": "2026-12-29",
+   "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
+   "url": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
+   "firstSeen": "2026-12-28T19:12:03Z",
+   "active": true
+  },
   {
    "id": "gp-3919",
    "title": "Two Skateboards Driving Simulator",
@@ -12,19 +25,6 @@
    "image": "https://www.gamerpower.com/offers/1b/6b319c067c7f1.jpg",
    "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
    "firstSeen": "2026-12-28T06:53:12Z",
-   "active": true
-  },
-  {
-   "id": "gp-3918",
-   "title": "Monument Valley 3",
-   "type": "game",
-   "group": "epic",
-   "platforms": "PC, Epic Games Store",
-   "worth": "$14.99",
-   "endsOn": "2026-12-28",
-   "image": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg",
-   "url": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway",
-   "firstSeen": "2026-12-27T20:44:10Z",
    "active": true
   },
   {
@@ -51,19 +51,6 @@
    "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
    "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
    "firstSeen": "2026-12-26T00:11:48Z",
-   "active": true
-  },
-  {
-   "id": "gp-3910",
-   "title": "Memoria",
-   "type": "game",
-   "group": "gog",
-   "platforms": "PC, GOG",
-   "worth": "$19.99",
-   "endsOn": "2026-12-28",
-   "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
-   "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
-   "firstSeen": "2026-12-25T18:47:49Z",
    "active": true
   },
   {
@@ -546,6 +533,32 @@
    "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
    "firstSeen": "2026-10-26T19:15:59Z",
    "active": true
+  },
+  {
+   "id": "gp-3918",
+   "title": "Monument Valley 3",
+   "type": "game",
+   "group": "epic",
+   "platforms": "PC, Epic Games Store",
+   "worth": "$14.99",
+   "endsOn": "2026-12-28",
+   "image": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg",
+   "url": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway",
+   "firstSeen": "2026-12-27T20:44:10Z",
+   "active": false
+  },
+  {
+   "id": "gp-3910",
+   "title": "Memoria",
+   "type": "game",
+   "group": "gog",
+   "platforms": "PC, GOG",
+   "worth": "$19.99",
+   "endsOn": "2026-12-28",
+   "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
+   "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
+   "firstSeen": "2026-12-25T18:47:49Z",
+   "active": false
   },
   {
    "id": "gp-3917",
