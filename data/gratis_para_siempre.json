@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:01:49Z",
+ "updatedAt": "2026-12-30T22:14:33Z",
  "games": [
   {
    "id": "steam-730",
@@ -64,31 +64,6 @@
    ]
   },
   {
-   "id": "steam-1172470",
-   "title": "Apex Legends™",
-   "url": "https://store.steampowered.com/app/1172470/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/6cf04767652d703b6050da84b82cfb1194258d7d/header.jpg?t=1790164440",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/9fbf2ae1cf580d02297a15b2bc9bf3f5b4ad7701/capsule_sm_120.jpg?t=1794958367",
-   "headerChecked": true,
-   "genres": [
-    "Acción",
-    "Aventura"
-   ]
-  },
-  {
-   "id": "steam-578080",
-   "title": "PUBG: BATTLEGROUNDS",
-   "url": "https://store.steampowered.com/app/578080/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1792718193",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/14f42ab797699a9c9f137fda66582d8776da4330/capsule_sm_120.jpg?t=1796284799",
-   "headerChecked": true,
-   "genres": [
-    "Acción",
-    "Aventura",
-    "Multijugador masivo"
-   ]
-  },
-  {
    "id": "steam-2767030",
    "title": "Marvel Rivals",
    "url": "https://store.steampowered.com/app/2767030/",
@@ -115,6 +90,18 @@
    ]
   },
   {
+   "id": "steam-1172470",
+   "title": "Apex Legends™",
+   "url": "https://store.steampowered.com/app/1172470/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/6cf04767652d703b6050da84b82cfb1194258d7d/header.jpg?t=1790164440",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/9fbf2ae1cf580d02297a15b2bc9bf3f5b4ad7701/capsule_sm_120.jpg?t=1794958367",
+   "headerChecked": true,
+   "genres": [
+    "Acción",
+    "Aventura"
+   ]
+  },
+  {
    "id": "steam-230410",
    "title": "Warframe",
    "url": "https://store.steampowered.com/app/230410/",
@@ -127,11 +114,11 @@
    ]
   },
   {
-   "id": "steam-1203220",
-   "title": "NARAKA: BLADEPOINT",
-   "url": "https://store.steampowered.com/app/1203220/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203220/c49b1b17def4a5145eb97c262c09877f69678696/capsule_sm_120.jpg?t=1798597372",
+   "id": "steam-578080",
+   "title": "PUBG: BATTLEGROUNDS",
+   "url": "https://store.steampowered.com/app/578080/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1792718193",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/14f42ab797699a9c9f137fda66582d8776da4330/capsule_sm_120.jpg?t=1796284799",
    "headerChecked": true,
    "genres": [
     "Acción",
@@ -148,6 +135,19 @@
    "headerChecked": true,
    "genres": [
     "Acción"
+   ]
+  },
+  {
+   "id": "steam-1203220",
+   "title": "NARAKA: BLADEPOINT",
+   "url": "https://store.steampowered.com/app/1203220/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203220/c49b1b17def4a5145eb97c262c09877f69678696/capsule_sm_120.jpg?t=1798653946",
+   "headerChecked": true,
+   "genres": [
+    "Acción",
+    "Aventura",
+    "Multijugador masivo"
    ]
   },
   {
@@ -212,11 +212,11 @@
    ]
   },
   {
-   "id": "steam-3564740",
-   "title": "Where Winds Meet",
-   "url": "https://store.steampowered.com/app/3564740/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/6083e91454cf6ad67242a0799c4fc7d0dd3f8bde/header.jpg?t=1792379585",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/1d493109ccaa6a38e818a54e64118687129bdba9/capsule_sm_120_alt_assets_11.jpg?t=1798510272",
+   "id": "steam-216150",
+   "title": "MapleStory",
+   "url": "https://store.steampowered.com/app/216150/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/216150/903ea857e7b2944b4738a01054c1560a455ab32b/header_alt_assets_21.jpg?t=1792606813",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/216150/9c08427313c517368c4da57530fe59f552bd97b8/capsule_sm_120.jpg?t=1796950813",
    "headerChecked": true,
    "genres": [
     "Acción",
@@ -225,11 +225,11 @@
    ]
   },
   {
-   "id": "steam-216150",
-   "title": "MapleStory",
-   "url": "https://store.steampowered.com/app/216150/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/216150/903ea857e7b2944b4738a01054c1560a455ab32b/header_alt_assets_21.jpg?t=1792606813",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/216150/9c08427313c517368c4da57530fe59f552bd97b8/capsule_sm_120.jpg?t=1796950813",
+   "id": "steam-3564740",
+   "title": "Where Winds Meet",
+   "url": "https://store.steampowered.com/app/3564740/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/6083e91454cf6ad67242a0799c4fc7d0dd3f8bde/header.jpg?t=1792379585",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/1d493109ccaa6a38e818a54e64118687129bdba9/capsule_sm_120_alt_assets_11.jpg?t=1798510272",
    "headerChecked": true,
    "genres": [
     "Acción",
@@ -288,50 +288,6 @@
    ]
   },
   {
-   "id": "steam-2507950",
-   "title": "Delta Force",
-   "url": "https://store.steampowered.com/app/2507950/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2507950/978829ad97a5139127a4fccf35d8a95ef6b0f9e3/capsule_sm_120_alt_assets_17.jpg?t=1797576480",
-   "headerChecked": true,
-   "genres": [
-    "Acción",
-    "Aventura",
-    "Multijugador masivo"
-   ]
-  },
-  {
-   "id": "steam-1973530",
-   "title": "Limbus Company",
-   "url": "https://store.steampowered.com/app/1973530/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1792746022",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1973530/capsule_sm_120.jpg?t=1797596506",
-   "headerChecked": true,
-   "genres": []
-  },
-  {
-   "id": "steam-2139460",
-   "title": "Once Human",
-   "url": "https://store.steampowered.com/app/2139460/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/c18b08a2f93dec32fcc5fa71bc2da44ee42de1f0/header.jpg?t=1792640697",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2139460/532a9ad282f0a0605f16c27b8dcbb86318c10b00/capsule_sm_120.jpg?t=1797820936",
-   "headerChecked": true,
-   "genres": [
-    "Acción",
-    "Aventura",
-    "Casual"
-   ]
-  },
-  {
-   "id": "steam-1049590",
-   "title": "Eternal Return",
-   "url": "https://store.steampowered.com/app/1049590/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/cfcafba40ff95f0f2aebeb2095c6ba70b69116cb/header.jpg?t=1798015185",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1049590/7209d36b0437a411c2fef126fcf02c9579f8da77/capsule_sm_120.jpg?t=1798015185",
-   "headerChecked": true,
-   "genres": []
-  },
-  {
    "id": "steam-4162040",
    "title": "Zenless Zone Zero",
    "url": "https://store.steampowered.com/app/4162040/",
@@ -358,6 +314,15 @@
    ]
   },
   {
+   "id": "steam-1973530",
+   "title": "Limbus Company",
+   "url": "https://store.steampowered.com/app/1973530/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1792746022",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1973530/capsule_sm_120.jpg?t=1797596506",
+   "headerChecked": true,
+   "genres": []
+  },
+  {
    "id": "steam-1085660",
    "title": "Destiny 2",
    "url": "https://store.steampowered.com/app/1085660/",
@@ -370,6 +335,19 @@
    ]
   },
   {
+   "id": "steam-2139460",
+   "title": "Once Human",
+   "url": "https://store.steampowered.com/app/2139460/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/c18b08a2f93dec32fcc5fa71bc2da44ee42de1f0/header.jpg?t=1792640697",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2139460/532a9ad282f0a0605f16c27b8dcbb86318c10b00/capsule_sm_120.jpg?t=1797820936",
+   "headerChecked": true,
+   "genres": [
+    "Acción",
+    "Aventura",
+    "Casual"
+   ]
+  },
+  {
    "id": "steam-2141910",
    "title": "Magic: The Gathering Arena",
    "url": "https://store.steampowered.com/app/2141910/",
@@ -378,6 +356,19 @@
    "headerChecked": true,
    "genres": [
     "Estrategia"
+   ]
+  },
+  {
+   "id": "steam-2507950",
+   "title": "Delta Force",
+   "url": "https://store.steampowered.com/app/2507950/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2507950/978829ad97a5139127a4fccf35d8a95ef6b0f9e3/capsule_sm_120_alt_assets_17.jpg?t=1797576480",
+   "headerChecked": true,
+   "genres": [
+    "Acción",
+    "Aventura",
+    "Multijugador masivo"
    ]
   },
   {
@@ -406,6 +397,26 @@
    ]
   },
   {
+   "id": "steam-2073850",
+   "title": "THE FINALS",
+   "url": "https://store.steampowered.com/app/2073850/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796292146",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2073850/f68c29ce93dd6eedf9d3c71c26a122e87a1c14c3/capsule_sm_120.jpg?t=1796896659",
+   "headerChecked": true,
+   "genres": [
+    "Acción"
+   ]
+  },
+  {
+   "id": "steam-1049590",
+   "title": "Eternal Return",
+   "url": "https://store.steampowered.com/app/1049590/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/cfcafba40ff95f0f2aebeb2095c6ba70b69116cb/header.jpg?t=1798015185",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1049590/7209d36b0437a411c2fef126fcf02c9579f8da77/capsule_sm_120.jpg?t=1798015185",
+   "headerChecked": true,
+   "genres": []
+  },
+  {
    "id": "steam-1449850",
    "title": "Yu-Gi-Oh! Master Duel",
    "url": "https://store.steampowered.com/app/1449850/",
@@ -414,18 +425,6 @@
    "headerChecked": true,
    "genres": [
     "Simuladores",
-    "Estrategia"
-   ]
-  },
-  {
-   "id": "steam-2426960",
-   "title": "Summoners' War: Sky Arena",
-   "url": "https://store.steampowered.com/app/2426960/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2426960/aff09e5b6524828ef6902009f5de3d78bd79c443/header.jpg?t=1794017117",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2426960/be2f693ff5b3bcde9305279f21f1a2e9fd020dbd/capsule_sm_120.jpg?t=1794017117",
-   "headerChecked": true,
-   "genres": [
-    "Rol",
     "Estrategia"
    ]
   },
@@ -443,27 +442,15 @@
    ]
   },
   {
-   "id": "steam-1599340",
-   "title": "Lost Ark",
-   "url": "https://store.steampowered.com/app/1599340/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599340/header.jpg?t=1763571534",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599340/capsule_sm_120.jpg?t=1763571534",
+   "id": "steam-2426960",
+   "title": "Summoners' War: Sky Arena",
+   "url": "https://store.steampowered.com/app/2426960/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2426960/aff09e5b6524828ef6902009f5de3d78bd79c443/header.jpg?t=1794017117",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2426960/be2f693ff5b3bcde9305279f21f1a2e9fd020dbd/capsule_sm_120.jpg?t=1794017117",
    "headerChecked": true,
    "genres": [
-    "Acción",
-    "Aventura",
-    "Multijugador masivo"
-   ]
-  },
-  {
-   "id": "steam-2073850",
-   "title": "THE FINALS",
-   "url": "https://store.steampowered.com/app/2073850/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796292146",
-   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2073850/f68c29ce93dd6eedf9d3c71c26a122e87a1c14c3/capsule_sm_120.jpg?t=1796896659",
-   "headerChecked": true,
-   "genres": [
-    "Acción"
+    "Rol",
+    "Estrategia"
    ]
   },
   {
@@ -488,6 +475,19 @@
    "genres": [
     "Acción",
     "Aventura",
+    "Multijugador masivo"
+   ]
+  },
+  {
+   "id": "steam-766570",
+   "title": "Russian Fishing 4",
+   "url": "https://store.steampowered.com/app/766570/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/766570/header.jpg?t=1796827826",
+   "imageSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/766570/capsule_sm_120.jpg?t=1796827826",
+   "headerChecked": true,
+   "genres": [
+    "Aventura",
+    "Casual",
     "Multijugador masivo"
    ]
   }
