@@ -1,30 +1,18 @@
 {
- "updatedAt": "2026-12-31T06:43:22Z",
+ "updatedAt": "2026-12-31T16:29:58Z",
  "games": {
   "genshin": {
-   "lastOk": "2026-12-31T06:43:22Z",
+   "lastOk": "2026-12-31T16:29:58Z",
    "sources": [
     "seria",
     "ennead"
    ],
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/e2/13/5ce21317-a08a-24ac-cc5f-2b25a4d71fa6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
    "codes": {
-    "AMONGSNEZHNAYA": {
-     "firstSeen": "2026-12-16T09:13:22Z",
-     "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
-     "rewards": [
-      "Mora ×20000",
-      "Experiencia de héroe ×3",
-      "Rimecurrant Ice Cream",
-      "Mint Jelly"
-     ],
-     "announced": true
-    },
     "ANASTASYA": {
      "firstSeen": "2026-12-04T23:19:29Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Mora ×20000",
       "Experiencia de héroe ×2",
@@ -35,7 +23,7 @@
     "BDDXLL2RKD9S": {
      "firstSeen": "2026-12-04T13:54:27Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Protogemas ×60",
       "Experiencia de aventurero ×5"
@@ -45,7 +33,7 @@
     "HAPPYNEWYEAR": {
      "firstSeen": "2026-12-28T06:53:12Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Mora ×20000",
       "Grace of Everwinter ×1",
@@ -60,7 +48,7 @@
     "IVYY41SS212I": {
      "firstSeen": "2026-12-24T18:54:01Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Protogemas ×60",
       "Experiencia de aventurero ×5"
@@ -70,7 +58,7 @@
     "TSARITSA": {
      "firstSeen": "2026-12-29T12:44:07Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Protogemas ×30",
       "Mora ×20000",
@@ -81,7 +69,7 @@
     "TSARITSASCALLTOARMS": {
      "firstSeen": "2026-12-16T09:13:22Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Protogemas ×40",
       "Mora ×20000",
@@ -92,7 +80,7 @@
     "ULBBS93Q1I7R": {
      "firstSeen": "2026-12-16T21:11:52Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Mora ×10000",
       "Experiencia de aventurero ×10",
@@ -101,6 +89,19 @@
       "Jueyun Chili Chicken ×5"
      ],
      "announced": true
+    },
+    "AMONGSNEZHNAYA": {
+     "firstSeen": "2026-12-16T09:13:22Z",
+     "status": "vencido",
+     "lastSeen": "2026-12-31T06:43:22Z",
+     "rewards": [
+      "Mora ×20000",
+      "Experiencia de héroe ×3",
+      "Rimecurrant Ice Cream",
+      "Mint Jelly"
+     ],
+     "announced": true,
+     "expiredAt": "2026-12-31T16:29:58Z"
     },
     "GS73XIABBB": {
      "firstSeen": "2026-12-11T05:57:21Z",
@@ -539,17 +540,11 @@
      "rewards": [],
      "expiredAt": null,
      "announced": true
-    },
-    "56CACUCUVSAJAW": {
-     "status": "vencido",
-     "rewards": [],
-     "expiredAt": null,
-     "announced": true
     }
    }
   },
   "starrail": {
-   "lastOk": "2026-12-31T06:43:22Z",
+   "lastOk": "2026-12-31T16:29:58Z",
    "sources": [
     "seria",
     "ennead"
@@ -559,7 +554,7 @@
     "4TKSX77Y58QK": {
      "firstSeen": "2026-10-26T14:47:45Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Jade Estelar ×30",
       "Guía del viajero ×3",
@@ -572,7 +567,7 @@
     "5A5VAMGNBAV3": {
      "firstSeen": "2026-12-24T18:54:01Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Jade Estelar ×50",
       "Créditos ×10000"
@@ -582,7 +577,7 @@
     "CREATIONNYMPH": {
      "firstSeen": "2026-10-26T14:47:45Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Jade Estelar ×60",
       "Fuel ×1",
@@ -593,14 +588,14 @@
     "CTK5DRQVT48F": {
      "firstSeen": "2026-10-26T14:47:45Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [],
      "announced": true
     },
     "STARRAILGIFT": {
      "firstSeen": "2026-10-26T14:47:45Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Jade Estelar ×50",
       "Créditos ×10k",
@@ -612,7 +607,7 @@
     "STARRAILZZZERO": {
      "firstSeen": "2026-12-23T11:36:39Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "The Fluffy Multi-Functional Fan Glowstick ×2",
       "Guía del viajero ×3"
@@ -923,7 +918,7 @@
    }
   },
   "zenless": {
-   "lastOk": "2026-12-31T06:43:22Z",
+   "lastOk": "2026-12-31T16:29:58Z",
    "sources": [
     "seria",
     "ennead"
@@ -933,7 +928,7 @@
     "HOLLOWRUN34": {
      "firstSeen": "2026-11-21T12:46:08Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Policromos ×20",
       "Dinis ×2,222"
@@ -943,7 +938,7 @@
     "INKSHIFT34": {
      "firstSeen": "2026-11-21T12:46:08Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Policromos ×20",
       "Dinis ×2,222"
@@ -953,7 +948,7 @@
     "LEVELUP34": {
      "firstSeen": "2026-11-21T12:46:08Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Policromos ×20",
       "Dinis ×2,222"
@@ -963,7 +958,7 @@
     "RETURN2ZZZ": {
      "firstSeen": "2026-12-04T13:54:27Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Policromos ×60",
       "Dinis ×6,666"
@@ -972,7 +967,7 @@
     "SEASUNBRINGER": {
      "firstSeen": "2026-12-27T15:25:38Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Módulo de energía de amplificador ×1",
       "Dinis ×20,000"
@@ -982,7 +977,7 @@
     "WITHCECILIA": {
      "firstSeen": "2026-12-30T17:01:49Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Policromos ×300",
       "Registro de investigador sénior ×2",
@@ -994,7 +989,7 @@
     "ZENLESSGIFT": {
      "firstSeen": "2026-10-26T14:47:45Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Policromos ×50",
       "Registro de investigador oficial ×2",
@@ -1006,7 +1001,7 @@
     "ZZZ34SUNBRINGER": {
      "firstSeen": "2026-11-20T17:00:25Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Policromos ×60",
       "Dinis ×6,666"
@@ -1016,7 +1011,7 @@
     "ZZZHSRCOLLAB": {
      "firstSeen": "2026-11-20T17:00:25Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Policromos ×50"
      ],
@@ -1295,7 +1290,7 @@
    }
   },
   "honkai3rd": {
-   "lastOk": "2026-12-31T06:43:22Z",
+   "lastOk": "2026-12-31T16:29:58Z",
    "sources": [
     "seria",
     "ennead"
@@ -1305,13 +1300,13 @@
     "HONKAI23": {
      "firstSeen": null,
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": []
     },
     "JQSMMXE5TO": {
      "firstSeen": "2026-12-22T02:12:25Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Asterita ×500",
       "Poción de energía ×1",
@@ -1322,7 +1317,7 @@
     "N61QCLK6JK": {
      "firstSeen": "2026-12-08T02:14:39Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Asterita ×500",
       "Poción de energía ×1",
@@ -1333,7 +1328,7 @@
     "SEEYOU2027": {
      "firstSeen": "2026-12-09T01:56:04Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Cristales ×60"
      ],
@@ -1342,7 +1337,7 @@
     "ZYI8UOJY6Z": {
      "firstSeen": "2026-12-28T06:53:12Z",
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "Cristales ×100"
      ],
@@ -1608,7 +1603,7 @@
    }
   },
   "themis": {
-   "lastOk": "2026-12-31T06:43:22Z",
+   "lastOk": "2026-12-31T16:29:58Z",
    "sources": [
     "seria",
     "ennead"
@@ -1618,7 +1613,7 @@
     "4B4JWV05RQ": {
      "firstSeen": null,
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "S-Chip ×240",
       "Stellin ×18888",
@@ -1630,7 +1625,7 @@
     "979RARIB1Q": {
      "firstSeen": null,
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "S-Chip ×80",
       "Oracle of Justice III ×30"
@@ -1639,7 +1634,7 @@
     "AMORAEENSNARE": {
      "firstSeen": null,
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "S-Chip ×180"
      ]
@@ -1647,7 +1642,7 @@
     "GNHRYRJJ8J": {
      "firstSeen": null,
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "S-Chip ×80",
       "Oracle of Justice III ×30"
@@ -1656,7 +1651,7 @@
     "GTSRCRAZ4Z": {
      "firstSeen": null,
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "S-Chip ×240",
       "Stellin ×18888",
@@ -1668,7 +1663,7 @@
     "HAPPYWOMENSDAY2026": {
      "firstSeen": null,
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "S-Chip ×60",
       "Energy Drink Basic Pack ×3",
@@ -1678,7 +1673,7 @@
     "HBDARTEM2026": {
      "firstSeen": null,
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "S-Chip ×20",
       "Stellin ×10000",
@@ -1688,7 +1683,7 @@
     "NJET65QA1C": {
      "firstSeen": null,
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "S-Chip ×80",
       "Energy Drink Family Pack ×1",
@@ -1698,7 +1693,7 @@
     "NUJRJRZP0E": {
      "firstSeen": null,
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "S-Chip ×240",
       "Stellin ×18888",
@@ -1710,7 +1705,7 @@
     "VQ1VHJKR6V": {
      "firstSeen": null,
      "status": "activo",
-     "lastSeen": "2026-12-31T06:43:22Z",
+     "lastSeen": "2026-12-31T16:29:58Z",
      "rewards": [
       "S-Chip ×80",
       "Energy Drink Family Pack ×1",
