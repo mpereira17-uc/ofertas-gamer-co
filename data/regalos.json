@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T22:19:32Z",
+ "updatedAt": "2027-01-02T06:41:41Z",
  "items": [
   {
    "id": "gp-3924",
@@ -67,19 +67,6 @@
    "active": true
   },
   {
-   "id": "gp-3913",
-   "title": "Hotdog Killer",
-   "type": "game",
-   "group": "itch",
-   "platforms": "PC, Itch.io",
-   "worth": "$3.50",
-   "endsOn": "2027-01-01",
-   "image": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
-   "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
-   "firstSeen": "2026-12-25T18:47:49Z",
-   "active": true
-  },
-  {
    "id": "gp-3914",
    "title": "Labyrinthine Dreams",
    "type": "game",
@@ -119,19 +106,6 @@
    "active": true
   },
   {
-   "id": "gp-3628",
-   "title": "Liminal Lane",
-   "type": "game",
-   "group": "itch",
-   "platforms": "PC, Itch.io, DRM-Free",
-   "worth": "$1.99",
-   "endsOn": "2027-01-01",
-   "image": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
-   "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
-   "firstSeen": "2026-12-25T18:47:49Z",
-   "active": true
-  },
-  {
    "id": "gp-3911",
    "title": "Easy as Pi",
    "type": "game",
@@ -158,19 +132,6 @@
    "active": true
   },
   {
-   "id": "gp-3771",
-   "title": "Liminal Space Holiday",
-   "type": "game",
-   "group": "itch",
-   "platforms": "PC, Itch.io, DRM-Free",
-   "worth": "$3.00",
-   "endsOn": "2027-01-01",
-   "image": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
-   "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
-   "firstSeen": "2026-12-25T18:47:49Z",
-   "active": true
-  },
-  {
    "id": "gp-3096",
    "title": "Madness Inside",
    "type": "game",
@@ -180,19 +141,6 @@
    "endsOn": "2027-12-31",
    "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
    "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
-   "firstSeen": "2026-12-25T18:47:49Z",
-   "active": true
-  },
-  {
-   "id": "gp-3595",
-   "title": "The Lost Painter",
-   "type": "game",
-   "group": "itch",
-   "platforms": "PC, Itch.io, DRM-Free",
-   "worth": "$2.99",
-   "endsOn": "2027-01-01",
-   "image": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
-   "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
    "firstSeen": "2026-12-25T18:47:49Z",
    "active": true
   },
@@ -353,19 +301,6 @@
    "active": true
   },
   {
-   "id": "gp-3553",
-   "title": "Sleep Demon",
-   "type": "game",
-   "group": "itch",
-   "platforms": "PC, Itch.io, DRM-Free",
-   "worth": "$1.99",
-   "endsOn": "2027-01-01",
-   "image": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
-   "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
-   "firstSeen": "2026-12-25T18:47:49Z",
-   "active": true
-  },
-  {
    "id": "gp-3486",
    "title": "Chop Shop Playtest (Steam)",
    "type": "early access",
@@ -442,6 +377,71 @@
    "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
    "firstSeen": "2026-10-26T19:15:59Z",
    "active": true
+  },
+  {
+   "id": "gp-3913",
+   "title": "Hotdog Killer",
+   "type": "game",
+   "group": "itch",
+   "platforms": "PC, Itch.io",
+   "worth": "$3.50",
+   "endsOn": "2027-01-01",
+   "image": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
+   "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
+   "firstSeen": "2026-12-25T18:47:49Z",
+   "active": false
+  },
+  {
+   "id": "gp-3628",
+   "title": "Liminal Lane",
+   "type": "game",
+   "group": "itch",
+   "platforms": "PC, Itch.io, DRM-Free",
+   "worth": "$1.99",
+   "endsOn": "2027-01-01",
+   "image": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
+   "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
+   "firstSeen": "2026-12-25T18:47:49Z",
+   "active": false
+  },
+  {
+   "id": "gp-3771",
+   "title": "Liminal Space Holiday",
+   "type": "game",
+   "group": "itch",
+   "platforms": "PC, Itch.io, DRM-Free",
+   "worth": "$3.00",
+   "endsOn": "2027-01-01",
+   "image": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
+   "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
+   "firstSeen": "2026-12-25T18:47:49Z",
+   "active": false
+  },
+  {
+   "id": "gp-3595",
+   "title": "The Lost Painter",
+   "type": "game",
+   "group": "itch",
+   "platforms": "PC, Itch.io, DRM-Free",
+   "worth": "$2.99",
+   "endsOn": "2027-01-01",
+   "image": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
+   "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
+   "firstSeen": "2026-12-25T18:47:49Z",
+   "active": false
+  },
+  {
+   "id": "gp-3553",
+   "title": "Sleep Demon",
+   "type": "game",
+   "group": "itch",
+   "platforms": "PC, Itch.io, DRM-Free",
+   "worth": "$1.99",
+   "endsOn": "2027-01-01",
+   "image": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
+   "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
+   "firstSeen": "2026-12-25T18:47:49Z",
+   "active": false
   },
   {
    "id": "gp-3922",
@@ -704,19 +704,6 @@
    "active": false
   },
   {
-   "id": "gp-3894",
-   "title": "Circle Empires",
-   "type": "game",
-   "group": "gog",
-   "platforms": "PC, GOG",
-   "worth": "$8.99",
-   "endsOn": "2026-12-21",
-   "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
-   "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
-   "firstSeen": "2026-12-18T15:05:47Z",
-   "active": false
-  },
-  {
    "id": "gp-3901",
    "title": "Graveyard Keeper",
    "type": "game",
@@ -743,32 +730,6 @@
    "active": false
   },
   {
-   "id": "gp-3896",
-   "title": "Vampire Party",
-   "type": "game",
-   "group": "steam",
-   "platforms": "PC, Steam",
-   "worth": "$1.99",
-   "endsOn": "2026-12-20",
-   "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-   "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-   "firstSeen": "2026-12-18T20:36:25Z",
-   "active": false
-  },
-  {
-   "id": "gp-3893",
-   "title": "Nightholme Playtest (Steam)",
-   "type": "early access",
-   "group": "steam",
-   "platforms": "PC, Steam",
-   "worth": "",
-   "endsOn": "2026-12-20",
-   "image": "https://www.gamerpower.com/offers/1b/6b24a3b918429.jpg",
-   "url": "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway",
-   "firstSeen": "2026-12-18T05:34:02Z",
-   "active": false
-  },
-  {
    "id": "gp-3898",
    "title": "Town of illustive",
    "type": "game",
@@ -779,32 +740,6 @@
    "image": "https://www.gamerpower.com/offers/1b/6b26a318536cc.jpg",
    "url": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway",
    "firstSeen": "2026-12-19T19:52:13Z",
-   "active": false
-  },
-  {
-   "id": "gp-3895",
-   "title": "PlateUp!",
-   "type": "game",
-   "group": "epic",
-   "platforms": "PC, Epic Games Store",
-   "worth": "$19.99",
-   "endsOn": "2026-12-19",
-   "image": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
-   "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
-   "firstSeen": "2026-12-18T20:36:25Z",
-   "active": false
-  },
-  {
-   "id": "gp-2994",
-   "title": "Breathedge (Steam)",
-   "type": "game",
-   "group": "steam",
-   "platforms": "PC, Steam",
-   "worth": "$24.99",
-   "endsOn": "2026-12-19",
-   "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
-   "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
-   "firstSeen": "2026-12-18T15:05:47Z",
    "active": false
   }
  ]
